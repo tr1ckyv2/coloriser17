@@ -56,7 +56,7 @@
     <string name="f_home_indicator_subtitle">Widens and centres the bottom gesture bar like the iPhone home indicator.</string>
 
     <string name="apply_note">Changes usually apply live. Corner radius, blur, glass tint, hidden views and the clear-all button return to their original look as soon as the setting is turned off.</string>
-    <string name="footer">Coloriser 17 v0.1.0\nRelease notes and source: github.com/tr1ckyv2/coloriser17\nAGPL-3.0 license</string>
+    <string name="footer">Coloriser 17 v1.0.0\nRelease notes and source: github.com/tr1ckyv2/coloriser17\nAGPL-3.0 license</string>
 
     <string name="f_style_title">iOS 27 built-in icons</string>
     <string name="f_style_subtitle">Replaces Wi-Fi, signal, battery and status glyphs with the iOS 27 assets from Coloriser 17.</string>

@@ -10,7 +10,7 @@ Coloriser 17 connects to the **ColorOS 17** `com.android.systemui` process on OP
 
 > This project is not affiliated with Apple, OPPO, OnePlus or realme. Apple, iOS, OPPO, OnePlus, realme and ColorOS are trademarks of their respective companies.
 
-## Features (v0.1.0)
+## Features (v1.0.0)
 
 All features except the experimental dark glass tint are **on** by default; dark glass is off on first install. The main switch (`iOS Look`) pauses everything; each feature can also be turned off on its own.
 
@@ -69,7 +69,7 @@ Do not forget to write `sdk.dir=<Android SDK path>` into `local.properties`. `ap
 
 ### Verification status
 
-- `v0.1.0`: verified with `:app:assembleDebug`, `:app:lintDebug` (0 issues) and 9 JVM unit tests (`IosTextTest`, `BatteryGeometryTest`, `SettingsKeysTest`, `FeatureCatalogTest`). The APK contains only module classes; the `libxposed` API and the Kotlin runtime are not bundled.
+- `v1.0.0`: verified with `:app:assembleDebug`, `:app:lintDebug` (0 issues) and 9 JVM unit tests (`IosTextTest`, `BatteryGeometryTest`, `SettingsKeysTest`, `FeatureCatalogTest`). The APK contains only module classes; the `libxposed` API and the Kotlin runtime are not bundled.
 - Core visual features (status bar clock, iOS battery, Wi-Fi icon, notification center glass cards and clock, control center corners and blue accent, 12/24-hour and night-mode checks) were checked on a physical ColorOS 17 device.
 - Hook targets are based on class names and method signatures of open-source modules that run on ColorOS 17 (see the credits list below).
 - ColorOS builds vary by device, region and OTA. If a feature has no effect, check the `Coloriser17` lines in the LSPosed log or restart SystemUI.
@@ -119,7 +119,7 @@ Coloriser 17 通过 [libxposed API 101](https://github.com/libxposed/api) 连接
 
 > 本项目与 Apple、OPPO、OnePlus 或 realme 无关。Apple、iOS、OPPO、OnePlus、realme 和 ColorOS 是各自公司的商标。
 
-### 功能（v0.1.0）
+### 功能（v1.0.0）
 
 除实验性的深色玻璃色调外，所有功能默认**开启**；深色玻璃在首次安装时关闭。主开关（`iOS 外观`）关闭后全部暂停，也可以单独关闭每一项。
 
@@ -178,7 +178,7 @@ APK 输出：`app/build/outputs/apk/debug/app-debug.apk`
 
 ### 验证状态
 
-- `v0.1.0`：已通过 `:app:assembleDebug`、`:app:lintDebug`（0 个问题）和 9 个 JVM 单元测试（`IosTextTest`、`BatteryGeometryTest`、`SettingsKeysTest`、`FeatureCatalogTest`）。APK 中只有模块类；不包含 `libxposed` API 和 Kotlin 运行时。
+- `v1.0.0`：已通过 `:app:assembleDebug`、`:app:lintDebug`（0 个问题）和 9 个 JVM 单元测试（`IosTextTest`、`BatteryGeometryTest`、`SettingsKeysTest`、`FeatureCatalogTest`）。APK 中只有模块类；不包含 `libxposed` API 和 Kotlin 运行时。
 - 核心视觉功能（状态栏时钟、iOS 电池、Wi-Fi 图标、通知中心玻璃卡片和时钟、控制中心圆角和蓝色强调、12/24 小时制和夜间模式检查）已在 ColorOS 17 真机上检查。
 - 钩子目标基于可在 ColorOS 17 上运行的开源模块（见下方致谢）的类名和方法签名。
 - ColorOS 版本会因设备、地区和 OTA 而不同。如果某个功能没有效果，请查看 LSPosed 日志中的 `Coloriser17` 行或重启 SystemUI。
@@ -228,7 +228,7 @@ Coloriser 17, OPPO / OnePlus / realme cihazlardaki **ColorOS 17** `com.android.s
 
 > Bu proje Apple, OPPO, OnePlus veya realme ile ilişkili değildir. Apple, iOS, OPPO, OnePlus, realme ve ColorOS ilgili şirketlerin ticari markalarıdır.
 
-### Özellikler (v0.1.0)
+### Özellikler (v1.0.0)
 
 Deneysel koyu cam tonu dışındaki tüm özellikler varsayılan olarak **açıktır**; koyu cam tonu ilk kurulumda kapalıdır. Ayarlardaki ana anahtar (`iOS Görünümü`) kapatılınca hepsi duraklar; tek tek kapatmak da mümkündür.
 
@@ -287,7 +287,7 @@ APK çıktısı: `app/build/outputs/apk/debug/app-debug.apk`
 
 ### Doğrulama durumu
 
-- `v0.1.0`: `:app:assembleDebug`, `:app:lintDebug` (0 sorun) ve 9 JVM birim testi (`IosTextTest`, `BatteryGeometryTest`, `SettingsKeysTest`, `FeatureCatalogTest`) ile doğrulanır. APK'da yalnızca modül sınıfları bulunur; `libxposed` API'si ve Kotlin çalışma zamanı pakete girmez.
+- `v1.0.0`: `:app:assembleDebug`, `:app:lintDebug` (0 sorun) ve 9 JVM birim testi (`IosTextTest`, `BatteryGeometryTest`, `SettingsKeysTest`, `FeatureCatalogTest`) ile doğrulanır. APK'da yalnızca modül sınıfları bulunur; `libxposed` API'si ve Kotlin çalışma zamanı pakete girmez.
 - Temel görsel özellikler (durum çubuğu saati, iOS pil, Wi-Fi simgesi, bildirim merkezi cam kartları ve saati, kontrol merkezi köşeleri ve mavi vurgu, 12/24 saat ve gece modu kontrolleri) fiziksel bir ColorOS 17 cihazında doğrulandı.
 - Kanca hedefleri, ColorOS 17 üzerinde çalışan açık kaynak modüllerin (aşağıdaki teşekkür listesi) sınıf adlarına ve yöntem imzalarına dayanır.
 - ColorOS yapıları cihaz, bölge ve OTA'ya göre değişebilir. Bir özellik etki etmezse LSPosed günlüğünde `Coloriser17` satırlarına bak veya SystemUI'yi yeniden başlat.

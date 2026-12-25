@@ -56,7 +56,7 @@
     <string name="f_home_indicator_subtitle">Alttaki hareket çubuğunu genişletir ve ortalar: iPhone ana çubuğu.</string>
 
     <string name="apply_note">Değişiklikler çoğu zaman anında uygulanır. Köşe yarıçapı, bulanıklık, cam tonu, gizlenen görünümler ve tümünü temizle düğmesi ayar kapanınca hemen eski hâline döner.</string>
-    <string name="footer">Coloriser 17 v0.1.0\nSürüm notları ve kaynak: github.com/tr1ckyv2/coloriser17\nAGPL-3.0 lisansı</string>
+    <string name="footer">Coloriser 17 v1.0.0\nSürüm notları ve kaynak: github.com/tr1ckyv2/coloriser17\nAGPL-3.0 lisansı</string>
 
     <string name="f_style_title">iOS 27 yerleşik simgeler</string>
     <string name="f_style_subtitle">Wi-Fi, sinyal, pil ve durum simgelerini Coloriser 17\'ın iOS 27 çizimleriyle değiştirir.</string>

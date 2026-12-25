@@ -56,7 +56,7 @@
     <string name="f_home_indicator_subtitle">把底部手势条加宽并居中，像 iPhone 主屏幕指示条一样。</string>
 
     <string name="apply_note">更改通常立即生效。关闭设置后，圆角、模糊、玻璃色调、隐藏的视图和全部清除按钮会立即恢复原样。</string>
-    <string name="footer">Coloriser 17 v0.1.0\n版本说明和源码：github.com/tr1ckyv2/coloriser17\nAGPL-3.0 许可</string>
+    <string name="footer">Coloriser 17 v1.0.0\n版本说明和源码：github.com/tr1ckyv2/coloriser17\nAGPL-3.0 许可</string>
 
     <string name="f_style_title">iOS 27 内置图标</string>
     <string name="f_style_subtitle">把 Wi-Fi、信号、电池和状态图标替换为 Coloriser 17 的 iOS 27 图标。</string>
