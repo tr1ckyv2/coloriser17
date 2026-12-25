@@ -385,6 +385,7 @@ public final class NotificationCenter {
                         lastSweep = now;
                         for (View root : windowRoots()) sweep(root, 0);
                     }
+                    if (c) refreshShadeHold();
                 } catch (Throwable ignored) {}
                 main.postDelayed(this, 600L);
             }
@@ -1114,7 +1115,33 @@ public final class NotificationCenter {
 
     /** Called from the shade fraction listener so the header overlays redraw during the open/close animation. */
     public static void onShadeChanged() {
+        try {
+            refreshShadeHold();
+        } catch (Throwable ignored) {}
         invalidateOverlays();
+    }
+
+    /**
+     * Keeps exactly one status strip visible. While the notification page is open our overlay row
+     * owns it; when the page is gone (or closed) the native status bar comes back.
+     */
+    private static void refreshShadeHold() {
+        if (!centerOn()) {
+            restoreNativeStatusBar();
+            return;
+        }
+        boolean held = false;
+        for (ViewGroup header : new ArrayList<>(HEADER_OVERLAYS.keySet())) {
+            if (header == null || !header.isAttachedToWindow() || header.getWidth() <= 0) continue;
+            int[] loc = new int[2];
+            header.getLocationOnScreen(loc);
+            if (loc[1] <= 3 || !inOpenShadePager(header) || headerAlpha(header) <= 0.01f) continue;
+            held = true;
+            if (controlCenterShowing(header)) hideNativeStatusBar();
+            else holdNativeStatusBar();
+            hideFakeStatusLayer(header);
+        }
+        if (!held) restoreNativeStatusBar();
     }
 
     /** Reads the native clock's own open scale from its settled open state, never a constant. */
@@ -1555,23 +1582,33 @@ public final class NotificationCenter {
                 if (loc[1] <= 3 || keyguardLocked(getContext())) return;
                 View row = icons == null ? null : icons.get();
                 View c = clock == null ? null : clock.get();
+                boolean ccShowing = controlCenterShowing(h);
                 float alpha = overlayContentAlpha(h, container, c);
-                if (alpha <= 0.01f) return;
+                if (alpha <= 0.01f && ccShowing) return;
+                // The notification center strip stays fixed while the page opens; it must not
+                // fade with the header date/clock, and the native bar is held hidden meanwhile.
+                float stripAlpha = ccShowing ? alpha : 1f;
                 DisplayMetrics dm = getResources().getDisplayMetrics();
                 float density = dm.density;
                 int width = getWidth() > 0 ? getWidth() : dm.widthPixels;
                 int height = getHeight() > 0 ? getHeight() : dm.heightPixels;
                 if (row != null && row.getWidth() > 0 && row.getHeight() > 0
                         && row.getVisibility() != View.GONE) {
+                    if (!ccShowing) {
+                        hideNativeStrip(row);
+                        holdNativeStatusBar();
+                        hideFakeStatusLayer(h);
+                    }
                     float left = width - STRIP_RIGHT_DP * density - row.getWidth();
                     float top = PIN_ICONS_CENTER_DP * density - row.getHeight() / 2f;
-                    int layer = canvas.saveLayerAlpha(0f, 0f, width, height, Math.round(alpha * 255f));
+                    int layer = canvas.saveLayerAlpha(0f, 0f, width, height,
+                            Math.round(stripAlpha * 255f));
                     canvas.translate(left, top);
                     row.draw(canvas);
                     canvas.restoreToCount(layer);
                 }
                 boolean night = UiContext.night();
-                if (c != null) {
+                if (alpha > 0.01f && c != null) {
                     String text = "";
                     if (c instanceof TextView t && t.getText() != null) text = t.getText().toString().trim();
                     if (!text.isEmpty()) {
@@ -1583,9 +1620,10 @@ public final class NotificationCenter {
                 }
                 Geom g = geom();
                 float stripW = row != null && row.getWidth() > 0 ? row.getWidth() : 40f * density;
-                drawStripLine(canvas, g, alpha, night,
+                drawStripLine(canvas, g, stripAlpha, night,
                         width - STRIP_RIGHT_DP * density - stripW / 2f,
                         Math.max(10f * density, stripW * 0.28f));
+                if (alpha <= 0.01f) return;
                 if (g.hasRow) {
                     drawTitle(canvas, g, alpha, night);
                     drawGlass(canvas, g.clearCx, g.clearCy, g.clearR, scales[BTN_CLEAR],
@@ -1833,6 +1871,29 @@ public final class NotificationCenter {
         STATUS_BAR_HANDLER.postDelayed(RESTORE_NATIVE_STATUS_BAR, 180L);
     }
 
+    /** Hides ColorOS's status bar without a timed restore; used while the notification page holds our strip. */
+    private static void holdNativeStatusBar() {
+        View bar = sNativeStatusBar.get();
+        if (bar == null || !bar.isAttachedToWindow()) {
+            if (bar != null && sNativeStatusBarHidden) {
+                try {
+                    if (bar.getAlpha() <= 0.01f) bar.setAlpha(1f);
+                } catch (Throwable ignored) {}
+            }
+            sNativeStatusBarHidden = false;
+            bar = findNativeStatusBar();
+            if (bar == null) return;
+            sNativeStatusBar = new java.lang.ref.WeakReference<>(bar);
+        }
+        try {
+            if (bar.getAlpha() > 0.01f) {
+                bar.setAlpha(0f);
+                sNativeStatusBarHidden = true;
+            }
+        } catch (Throwable ignored) {}
+        STATUS_BAR_HANDLER.removeCallbacks(RESTORE_NATIVE_STATUS_BAR);
+    }
+
     /** Hides the shade's native fake status layer (moving clock/strip ghost) while our header draws. */
     private static void hideFakeStatusLayer(View header) {
         try {
@@ -1918,7 +1979,8 @@ public final class NotificationCenter {
         boolean shadeActive = headerLoc[1] > 3
                 && inOpenShadePager(header) && headerAlpha(header) > 0.01f;
         if (shadeActive) {
-            hideNativeStatusBar();
+            if (controlCenterShowing(header)) hideNativeStatusBar();
+            else holdNativeStatusBar();
             hideFakeStatusLayer(header);
         } else {
             restoreNativeStatusBar();
