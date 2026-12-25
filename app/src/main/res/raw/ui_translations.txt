@@ -1,0 +1,527 @@
+# zh||en||tr||ru
+iOS 外观||iOS Look||iOS Görünümü||Стиль iOS
+为 ColorOS 17 系统界面带来 iOS 外观||An iOS look for the ColorOS 17 system interface||ColorOS 17 sistem arayüzü için iOS görünümü||Стиль iOS для системного интерфейса ColorOS 17
+iOS 外观||iOS Look||iOS Görünümü||Стиль iOS
+总开关。关闭后所有功能都会暂停。||Main switch. Turning it off pauses every feature.||Ana anahtar. Kapatınca tüm özellikler duraklar.||Главный переключатель. При выключении все функции приостанавливаются.
+语言||Language||Dil||Язык
+应用语言。不支持的系统语言使用英语。||App language. Other system languages use English.||Uygulama dili. Desteklenmeyen sistem dili İngilizce olur.||Язык приложения. Другие системные языки используют английский.
+跟随系统||System default||Sistem varsayılanı||Системный язык
+简体中文||简体中文||简体中文||简体中文
+状态栏||STATUS BAR||DURUM ÇUBUĞU||СТРОКА СОСТОЯНИЯ
+控制中心||CONTROL CENTER||KONTROL MERKEZİ||ЦЕНТР УПРАВЛЕНИЯ
+通知||NOTIFICATIONS||BİLDİRİMLER||УВЕДОМЛЕНИЯ
+锁屏||LOCK SCREEN||KİLİT EKRANI||ЭКРАН БЛОКИРОВКИ
+导航||NAVIGATION||GEZİNME||НАВИГАЦИЯ
+iOS 时钟样式||iOS clock style||iOS saat biçimi||Стиль часов iOS
+以 iOS 方式显示 24 小时制时间：09:41 → 9:41。时钟字体也会加粗。||Shows the 24-hour clock the iOS way: 09:41 → 9:41. Also gives the clock a heavier weight.||24 saatlik saati iOS gibi gösterir: 09:41 → 9:41. Saat yazı tipi de kalınlaşır.||Показывает 24-часовое время как в iOS: 09:41 → 9:41. Шрифт часов также становится жирнее.
+iOS 电池图标||iOS battery icon||iOS pil simgesi||Значок батареи iOS
+绘制圆角 iOS 电池。充电时为绿色，低电量模式时为黄色。||Draws a rounded iOS battery. Green while charging, yellow in low power mode.||Pil simgesini yuvarlak çerçeveli iOS pili yapar. Şarjda yeşil, düşük güçte sarı olur.||Рисует скруглённую батарею iOS. Зелёная при зарядке, жёлтая в режиме энергосбережения.
+iOS 信号和 Wi-Fi 图标||iOS signal and Wi-Fi icons||iOS sinyal ve Wi-Fi simgeleri||Значки сигнала и Wi-Fi iOS
+像 iOS 27 一样绘制信号格和 Wi-Fi 图标。隐藏振动、SIM 和其他额外图标。||Draws signal bars and the Wi-Fi icon like iOS 27. Hides vibrate, SIM and other extra icons.||Sinyal çubuklarını ve Wi-Fi simgesini iOS 27 gibi çizer. Titreşim, SIM ve diğer ek simgeleri gizler.||Рисует полоски сигнала и значок Wi-Fi как в iOS 27. Скрывает вибрацию, SIM и другие лишние значки.
+隐藏运营商名称||Hide carrier name||Taşıyıcı adını gizle||Скрыть имя оператора
+移除锁屏和控制中心中的运营商文字。||Removes the operator label from the lock screen and control center.||Kilit ekranı ve kontrol merkezindeki operatör yazısını kaldırır.||Убирает название оператора с экрана блокировки и из центра управления.
+隐藏网速||Hide network speed||Ağ hızını gizle||Скрыть скорость сети
+移除状态栏中的实时网速显示。||Removes the live speed readout from the status bar.||Durum çubuğundaki anlık hız göstergesini kaldırır.||Убирает текущую скорость сети из строки состояния.
+隐藏通知图标||Hide notification icons||Bildirim simgelerini gizle||Скрыть значки уведомлений
+状态栏只保留时钟和系统图标。||Leaves only the clock and system icons in the status bar.||Durum çubuğundaki bildirim simgelerini gizler.||Оставляет в строке состояния только часы и системные значки.
+圆角磁贴和滑块||Rounded tiles and sliders||Yuvarlak döşeme ve kaydırıcılar||Скруглённые плитки и ползунки
+为控制中心磁贴、2x1 卡片和亮度、音量滑块加上 28dp 圆角。关闭后磁贴、卡片和滑块圆角会立即恢复。||Gives control center tiles, 2x1 cards and brightness, volume sliders a 28dp corner radius. Turning it off restores tile, card and slider corners immediately.||Kontrol merkezi döşemelerine, 2x1 kartlara ve parlaklık, ses kaydırıcılarına 28dp yuvarlak köşe verir. Kapatınca döşeme, kart ve kaydırıcı köşeleri hemen eski hâline döner.||Даёт плиткам центра управления, карточкам 2x1 и ползункам яркости и звука скругление 28dp. После выключения углы плиток, карточек и ползунков сразу возвращаются.
+iOS 蓝色强调||iOS blue accent||iOS mavi vurgu||Синий акцент iOS
+用 iOS 系统蓝 (#0A84FF) 绘制开启的磁贴。||Paints active tiles in iOS system blue (#0A84FF).||Etkin döşemeleri iOS sistem mavisi (#0A84FF) ile boyar.||Красит активные плитки в системный синий iOS (#0A84FF).
+毛玻璃模糊||Frosted glass blur||Buzlu cam bulanıklığı||Матовое стекло
+增强通知栏和控制中心背景的模糊效果。||Increases the blur of the notification shade and control center backdrop.||Bildirim gölgesi ve kontrol merkezi arka planının bulanıklığını artırır.||Усиливает размытие фона шторки уведомлений и центра управления.
+深色毛玻璃（实验性）||Dark frosted glass (experimental)||Koyu buzlu cam (deneysel)||Тёмное матовое стекло (экспериментально)
+默认关闭。为控制中心背景添加半透明深色调。||Off by default. Adds a translucent dark tone to the control center backdrop.||Varsayılan olarak kapalıdır. Kontrol merkezi arka planına yarı saydam koyu bir ton ekler.||По умолчанию выключено. Добавляет полупрозрачный тёмный оттенок фону центра управления.
+iOS 27 通知中心||iOS 27 notification center||iOS 27 bildirim merkezi||Центр уведомлений iOS 27
+让通知卡片像 Liquid Glass 一样通透圆润。让时钟、日期和通知文字更接近 iOS 布局，并隐藏设置按钮和展开箭头。||Makes notification cards clear and round like Liquid Glass. Moves the clock, date and notification text closer to the iOS layout. Hides the settings button and expand arrows.||Bildirim kartlarını Liquid Glass gibi saydam ve yuvarlak yapar. Saat, tarih ve bildirim yazılarını iOS düzenine yaklaştırır; ayar ve açma oklarını gizler.||Делает карточки уведомлений прозрачными и округлыми, как Liquid Glass. Приближает часы, дату и текст уведомлений к раскладке iOS; скрывает кнопку настроек и стрелки раскрытия.
+圆形全部清除||Round clear all||Yuvarlak tümünü temizle||Круглая кнопка очистки
+把通知栏中的全部清除按钮变成圆形。||Turns the clear all button in the notification shade into a circle.||Bildirim tepsisindeki tümünü temizle düğmesini daire yapar.||Делает кнопку «Очистить всё» в шторке уведомлений круглой.
+iOS 锁屏时钟||iOS lock clock||iOS kilit saati||Часы на экране блокировки iOS
+为锁屏时钟使用粗体、紧凑的 iOS 风格字体。||Shows the lock screen clock with a heavy, tight iOS-style typeface.||Kilit ekranı saatini kalın ve sıkı aralıklı iOS yazı tipiyle gösterir.||Показывает часы на экране блокировки жирным плотным шрифтом в стиле iOS.
+iOS 主屏幕指示条||iOS home indicator||iOS ana çubuk||Индикатор «Домой» iOS
+把底部手势条加宽并居中，像 iPhone 主屏幕指示条一样。||Widens and centres the bottom gesture bar like the iPhone home indicator.||Alttaki hareket çubuğunu genişletir ve ortalar: iPhone ana çubuğu.||Расширяет и центрирует нижнюю полосу жестов, как индикатор «Домой» на iPhone.
+更改通常立即生效。关闭设置后，圆角、模糊、玻璃色调、隐藏的视图和全部清除按钮会立即恢复原样。||Changes usually apply live. Corner radius, blur, glass tint, hidden views and the clear-all button return to their original look as soon as the setting is turned off.||Değişiklikler çoğu zaman anında uygulanır. Köşe yarıçapı, bulanıklık, cam tonu, gizlenen görünümler ve tümünü temizle düğmesi ayar kapanınca hemen eski hâline döner.||Изменения обычно применяются сразу. Скругление, размытие, оттенок стекла, скрытые элементы и кнопка «Очистить всё» возвращаются к исходному виду сразу после выключения настройки.
+Coloriser 17 v0.1.0\n版本说明和源码：github.com/tr1ckyv2/coloriser17\nAGPL-3.0 许可||Coloriser 17 v0.1.0\nRelease notes and source: github.com/tr1ckyv2/coloriser17\nAGPL-3.0 license||Coloriser 17 v0.1.0\nSürüm notları ve kaynak: github.com/tr1ckyv2/coloriser17\nAGPL-3.0 lisansı||Coloriser 17 v0.1.0\nЗаметки о выпуске и исходный код: github.com/tr1ckyv2/coloriser17\nЛицензия AGPL-3.0
+iOS 27 内置图标||iOS 27 built-in icons||iOS 27 yerleşik simgeler||Встроенные значки iOS 27
+把 Wi-Fi、信号、电池和状态图标替换为 Coloriser 17 的 iOS 27 图标。||Replaces Wi-Fi, signal, battery and status glyphs with the iOS 27 assets from Coloriser 17.||Wi-Fi, sinyal, pil ve durum simgelerini Coloriser 17\'ın iOS 27 çizimleriyle değiştirir.||Заменяет значки Wi-Fi, сигнала, батареи и статуса на ресурсы iOS 27 из Coloriser 17.
+隐藏小号网络文字||Hide small network text||Küçük ağ yazısını gizle||Скрыть мелкий текст сети
+隐藏信号条旁的小号 4G/5G 文字。||Hides the small 4G/5G text beside the signal bars.||Sinyal çubuklarının yanındaki küçük 4G/5G yazısını gizler.||Скрывает мелкий текст 4G/5G рядом с полосками сигнала.
+大号 4G/5G 标签||Large 4G/5G label||Büyük 4G/5G etiketi||Крупная надпись 4G/5G
+使用移动数据时以苹果风格大字显示网络类型。||Draws the network type in large Apple-style letters on mobile data.||Mobil veride ağ türünü büyük Apple yazısıyla çizer.||Показывает тип сети крупными буквами в стиле Apple при мобильных данных.
+隐藏数据箭头||Hide data arrows||Veri oklarını gizle||Скрыть стрелки передачи данных
+隐藏信号图标旁的上下行箭头。||Hides the upload and download arrows beside the signal icon.||Sinyal simgesinin yanındaki yükleme ve indirme oklarını gizler.||Скрывает стрелки загрузки и отдачи рядом со значком сигнала.
+VPN 图标合并到 Wi-Fi||Merge VPN icon into Wi-Fi||VPN simgesini Wi-Fi\'ye birleştir||Объединить значок VPN с Wi-Fi
+在 Wi-Fi 图标角落显示小号 VPN 标记。||Shows a small VPN mark in the corner of the Wi-Fi icon.||Wi-Fi simgesinin köşesinde küçük bir VPN işareti gösterir.||Показывает маленькую метку VPN в углу значка Wi-Fi.
+电池内充电闪电||Charge bolt inside battery||Şarj şimşeği pilin içinde||Молния зарядки внутри батареи
+把充电闪电画在 iOS 电池图标内部。||Draws the charging bolt inside the iOS battery icon.||Şarj şimşeğini iOS pil simgesinin içine çizer.||Рисует молнию зарядки внутри значка батареи iOS.
+沉浸式手势条||Immersive gesture bar||Tam ekran hareket çubuğu||Погружаемая полоса жестов
+允许 Coloriser 17 调整手势条长度和导航栏占位。||Lets Coloriser 17 resize the gesture bar and the navigation insets.||Coloriser 17\'ın hareket çubuğu boyutunu ve gezinme boşluklarını ayarlamasını açar.||Позволяет Coloriser 17 менять размер полосы жестов и отступы навигации.
+电池与充电||Battery and charging||Pil ve şarj||Батарея и зарядка
+时钟旁图标||Clock-side icons||Saat yanı simgeleri||Значки рядом с часами
+大小与位置||Size and position||Boyut ve konum||Размер и положение
+时钟旁的图标||Icons beside the clock||Saatin yanındaki simgeler||Значки рядом с часами
+4G / 5G 苹果字体||4G / 5G Apple font||4G / 5G Apple yazısı||Шрифт Apple для 4G / 5G
+大号网络制式使用苹果网络字体。||Uses the Apple network font for the large network label.||Büyük ağ etiketi için Apple ağ yazısını kullanır.||Крупная надпись сети использует шрифт Apple.
+自定义 4G / 5G 字重||Custom 4G / 5G weight||Özel 4G / 5G kalınlığı||Своя толщина 4G / 5G
+关闭时使用 SF Pro 常规体（400）。||Off uses SF Pro regular (400).||Kapalıyken SF Pro normal (400) kullanılır.||Выключено — SF Pro обычный (400).
+电池苹果字体||Battery Apple font||Pil Apple yazısı||Шрифт Apple для батареи
+电量百分比使用苹果电池字体。||Uses the Apple battery font for the battery percentage.||Pil yüzdesi için Apple pil yazısını kullanır.||Процент батареи использует шрифт Apple.
+自定义电量字重||Custom battery weight||Özel pil kalınlığı||Своя толщина батареи
+关闭时使用 SF Pro 常规体（400）。||Off uses SF Pro regular (400).||Kapalıyken SF Pro normal (400) kullanılır.||Выключено — SF Pro обычный (400).
+定位自动补位||Auto location icon||Otomatik konum simgesi||Автозначок геолокации
+时钟旁有空位时显示定位图标。||Shows location beside the clock when the slot is free.||Yer boşsa saatin yanında konumu gösterir.||Показывает геолокацию рядом с часами, если место свободно.
+专注模式联动||Focus mode sync||Odak modu eşlemesi||Связь с режимом фокуса
+跟随就寝、驾驶和游戏模式。||Follows Bedtime, Driving and Game modes.||Uyku, Sürüş ve Oyun modlarını izler.||Следует режимам «Сон», «Вождение» и «Игра».
+iOS 风格图标||iOS style glyphs||iOS tarzı simgeler||Значки в стиле iOS
+时钟旁的状态图标使用 iOS 风格。||Uses iOS glyphs for clock-side status icons.||Saat yanı durum simgeleri için iOS çizimlerini kullanır.||Значки состояния рядом с часами в стиле iOS.
+图标切换动画||Icon crossfade||Simge geçişi||Плавная смена значков
+时钟后的图标切换时淡入淡出。||Fades clock-side icons when they change.||Saat yanı simgeler değişince yumuşak geçiş yapar.||Плавно меняет значки рядом с часами.
+彩色时钟胶囊||Colored clock capsules||Renkli saat kapsülleri||Цветные капсулы часов
+录屏红色，通话绿色，导航蓝色。||Red for recording, green for calls, blue for navigation.||Kayıtta kırmızı, aramada yeşil, gezinmede mavi.||Красный — запись, зелёный — звонок, синий — навигация.
+隐藏左侧应用通知图标||Hide left app notification icons||Soldaki uygulama simgelerini gizle||Скрыть значки приложений слева
+下拉仍可查看通知。||Notifications stay visible in the shade.||Bildirimler panelde görünmeye devam eder.||Уведомления остаются в шторке.
+通知图标跟随时钟大小||Scale notifications with clock||Bildirimleri saate göre ölçekle||Масштаб уведомлений по часам
+保留应用图标的原有图案和颜色。||Keeps app icon art and colors.||Uygulama simgelerinin resmi ve rengi korunur.||Сохраняет рисунок и цвет значков приложений.
+时钟大小||Clock size||Saat boyutu||Размер часов
+时钟字重||Clock weight||Saat kalınlığı||Толщина часов
+时钟上边距||Clock top margin||Saat üst boşluğu||Верхний отступ часов
+时钟下边距||Clock bottom margin||Saat alt boşluğu||Нижний отступ часов
+时钟左边距||Clock left margin||Saat sol boşluğu||Левый отступ часов
+时钟右边距||Clock right margin||Saat sağ boşluğu||Правый отступ часов
+整体图标大小||Overall icon size||Genel simge boyutu||Общий размер значков
+信号大小||Signal size||Sinyal boyutu||Размер сигнала
+4G / 5G 大小||4G / 5G size||4G / 5G boyutu||Размер 4G / 5G
+Wi-Fi 大小||Wi-Fi size||Wi-Fi boyutu||Размер Wi-Fi
+电池大小||Battery size||Pil boyutu||Размер батареи
+信号与 Wi-Fi 间距||Signal to Wi-Fi gap||Sinyal ile Wi-Fi arası||Промежуток сигнал — Wi-Fi
+Wi-Fi 与电池间距||Wi-Fi to battery gap||Wi-Fi ile pil arası||Промежуток Wi-Fi — батарея
+信号与大号制式间距||Signal to large label gap||Sinyal ile büyük yazı arası||Промежуток сигнал — крупная надпись
+大号制式与电池间距||Large label to battery gap||Büyük yazı ile pil arası||Промежуток надпись — батарея
+图标上边距||Icons top margin||Simgeler üst boşluğu||Верхний отступ значков
+图标下边距||Icons bottom margin||Simgeler alt boşluğu||Нижний отступ значков
+图标左边距||Icons left margin||Simgeler sol boşluğu||Левый отступ значков
+图标右边距||Icons right margin||Simgeler sağ boşluğu||Правый отступ значков
+4G / 5G 字重||4G / 5G weight||4G / 5G kalınlığı||Толщина 4G / 5G
+电量字重||Battery weight||Pil yazısı kalınlığı||Толщина батареи
+通知图标比例||Notification icon scale||Bildirim simgesi oranı||Масштаб значка уведомлений
+横条长度||Gesture bar length||Hareket çubuğu uzunluğu||Длина полосы жестов
+距屏幕底部||Gap from screen bottom||Ekran altına uzaklık||Отступ от нижнего края
+勿扰月亮||Do Not Disturb moon||Rahatsız etmeyin ayı||Луна «Не беспокоить»
+静音||Silent||Sessiz||Без звука
+振动||Vibrate||Titreşim||Вибрация
+闹钟||Alarm||Alarm||Будильник
+耳机||Headset||Kulaklık||Наушники
+蓝牙||Bluetooth||Bluetooth||Bluetooth
+空闲时显示||Idle icon||Boşta simgesi||Значок в покое
+时钟旁没有状态时显示的图标。||Icon shown when no clock-side status is active.||Saat yanında etkin durum yokken gösterilen simge.||Значок, когда рядом с часами нет активного статуса.
+恢复手势条默认||Reset gesture bar||Hareket çubuğunu sıfırla||Сбросить полосу жестов
+恢复默认长度和底部间距。||Returns length and bottom gap to defaults.||Uzunluk ve alt boşluğu varsayılana döndürür.||Возвращает длину и нижний отступ по умолчанию.
+关闭||Off||Kapalı||Выкл.
+爱心||Heart||Kalp||Сердце
+星星||Star||Yıldız||Звезда
+个人||Person||Kişi||Человек
+工作||Work||İş||Работа
+睡眠||Sleep||Uyku||Сон
+驾驶||Drive||Sürüş||Вождение
+游戏||Game||Oyun||Игра
+飞机||Airplane||Uçak||Самолёт
+大小位置||Size and position||Boyut ve konum||Размер и положение
+图标与导航||Icons and navigation||Simgeler ve gezinme||Значки и навигация
+机型预设||Device presets||Cihaz ön ayarları||Пресеты устройств
+关于||About||Hakkında||О программе
+布局||Layout||Düzen||Макет
+图标||Icons||Simgeler||Значки
+预设||Presets||Ön ayarlar||Пресеты
+时钟与图标||Clock and icons||Saat ve simgeler||Часы и значки
+左侧通知||Left notifications||Sol bildirimler||Уведомления слева
+信号与网络||Signal and network||Sinyal ve ağ||Сигнал и сеть
+电池与充电||Battery and charging||Pil ve şarj||Батарея и зарядка
+手势导航||Gesture navigation||Hareket gezinmesi||Навигация жестами
+未连接时仅供预览，修改不会保存。||Preview only while disconnected. Changes are not saved.||Bağlı değilken yalnız önizleme. Değişiklikler kaydedilmez.||Без подключения только просмотр. Изменения не сохраняются.
+设置已保存，重启系统界面后生效。||Saved. Restart System UI to apply.||Kaydedildi. Uygulamak için System UI'yı yeniden başlatın.||Сохранено. Перезапустите System UI.
+本机设置已连接||Local settings connected||Yerel ayarlar bağlı||Локальные настройки подключены
+读取设置失败||Failed to read settings||Ayarlar okunamadı||Не удалось прочитать настройки
+系统界面仍在运行旧版本||System UI is still running an old version||System UI hâlâ eski sürümü çalıştırıyor||System UI всё ещё работает на старой версии
+模块已更新，重启系统界面后生效||Module updated. Restart System UI to apply.||Modül güncellendi. Uygulamak için System UI'yı yeniden başlatın.||Модуль обновлён. Перезапустите System UI.
+系统界面未响应  ·  查看诊断||System UI not responding  ·  Diagnostics||System UI yanıt vermiyor  ·  Tanılama||System UI не отвечает  ·  Диагностика
+检测到异常  ·  查看诊断||Error detected  ·  Diagnostics||Hata algılandı  ·  Tanılama||Обнаружена ошибка  ·  Диагностика
+设置||Settings||Ayarlar||Настройки
+保存设置||Save settings||Ayarları kaydet||Сохранить настройки
+未保存：写入设置失败||Not saved: failed to write settings||Kaydedilmedi: ayarlar yazılamadı||Не сохранено: ошибка записи
+状态栏预览||Status bar preview||Durum çubuğu önizlemesi||Предпросмотр строки состояния
+  系统界面||  System UI||  System UI||  System UI
+  本机状态||  Local state||  Yerel durum||  Локальное состояние
+当前系统接口未匹配||Current system interfaces not matched||Geçerli sistem arayüzleri eşleşmedi||Текущие интерфейсы системы не найдены
+自定义 4G / 5G 字重||Custom 4G / 5G weight||Özel 4G / 5G kalınlığı||Своя толщина 4G / 5G
+自定义电量字重||Custom battery weight||Özel pil kalınlığı||Своя толщина батареи
+关闭时使用 SF Pro 常规体（400）||Off uses SF Pro regular (400)||Kapalıyken SF Pro normal (400)||Выкл. — SF Pro обычный (400)
+恢复默认||Reset to default||Varsayılana dön||Сбросить
+启动保护||Startup protection||Başlangıç koruması||Защита запуска
+部分功能已暂停||Some features are paused||Bazı özellikler duraklatıldı||Часть функций приостановлена
+已保留你的设置。建议先收集适配信息并检查冲突模块，确认后再重启系统界面重试。||Your settings are kept. Collect diagnostics and check conflicting modules before restarting System UI.||Ayarlarınız korundu. System UI'yı yeniden başlatmadan önce tanılama toplayın ve çakışan modülleri denetleyin.||Настройки сохранены. Соберите диагностику и проверьте конфликтующие модули перед перезапуском System UI.
+查看诊断||Diagnostics||Tanılama||Диагностика
+重启重试||Restart and retry||Yeniden başlat ve dene||Перезапустить
+  ·  查看更新||  ·  View update||  ·  Güncellemeyi gör||  ·  Обновление
+定位补位||Auto location||Otomatik konum||Авто геолокация
+专注联动||Focus sync||Odak eşlemesi||Связь с фокусом
+彩色胶囊||Colored capsules||Renkli kapsüller||Цветные капсулы
+未设置图标||No icon set||Simge ayarlanmadı||Значок не задан
+已隐藏||Hidden||Gizli||Скрыто
+系统大小||System size||Sistem boyutu||Системный размер
+大号 4G / 5G||Large 4G / 5G||Büyük 4G / 5G||Крупный 4G / 5G
+已隐藏角标||Badges hidden||Rozetler gizli||Метки скрыты
+系统制式||System label||Sistem etiketi||Системная надпись
+电池内闪电||Bolt inside battery||Pil içinde şimşek||Молния в батарее
+系统字体||System font||Sistem yazısı||Системный шрифт
+沉浸式未开启||Immersive off||Tam ekran kapalı||Иммерсивный выкл.
+iOS 27 内置图标||iOS 27 built-in icons||iOS 27 yerleşik simgeler||Встроенные значки iOS 27
+替换移动信号、Wi-Fi、电池和充电闪电||Replaces mobile signal, Wi-Fi, battery and charging bolt||Mobil sinyal, Wi-Fi, pil ve şarj şimşeğini değiştirir||Заменяет сигнал, Wi-Fi, батарею и молнию зарядки
+时钟后图标||Icons beside clock||Saat yanı simgeleri||Значки рядом с часами
+关闭||Off||Kapalı||Выкл.
+定位自动补位||Auto location||Otomatik konum||Авто геолокация
+时钟旁有空位时显示定位，已有图标时隐藏左侧重复的定位图标||Shows location beside the clock when a slot is free and hides the duplicate location icon on the left.||Yer boşsa saatin yanında konumu gösterir, soldaki yinelenen konum simgesini gizler.||Показывает геолокацию рядом с часами, если есть место, и скрывает дубль слева.
+空闲时显示||Idle icon||Boşta simgesi||Значок в покое
+专注模式联动||Focus mode sync||Odak modu eşlemesi||Связь с режимом фокуса
+跟随就寝、驾驶和游戏模式，普通定时勿扰仍显示月亮||Follows Bedtime, Driving and Game modes. Scheduled Do Not Disturb still shows the moon.||Uyku, Sürüş ve Oyun modlarını izler. Zamanlanmış Rahatsız Etmeyin yine ayı gösterir.||Следует режимам «Сон», «Вождение» и «Игра». Обычный «Не беспокоить» по расписанию показывает луну.
+iOS 风格图标||iOS style glyphs||iOS tarzı simgeler||Значки в стиле iOS
+用于时钟旁的状态图标和原位定位箭头||Used for clock-side status icons and the in-place location arrow||Saat yanı durum simgeleri ve yerinde konum oku için||Для значков состояния рядом с часами и стрелки геолокации.
+图标切换动画||Icon crossfade||Simge geçişi||Плавная смена значков
+时钟后的图标切换时淡入淡出||Fades icons beside the clock when they change||Saat yanı simgeler değişince yumuşak geçiş yapar||Плавно меняет значки рядом с часами
+彩色时钟胶囊||Colored clock capsules||Renkli saat kapsülleri||Цветные капсулы часов
+录屏为红色，通话为绿色，导航为蓝色。部分应用可能无法识别||Red for recording, green for calls, blue for navigation. Some apps may not be recognized.||Kayıtta kırmızı, aramada yeşil, gezinmede mavi. Bazı uygulamalar tanımayabilir.||Красный — запись, зелёный — звонок, синий — навигация. Некоторые приложения не определяются.
+隐藏左侧应用通知图标||Hide left app notification icons||Soldaki uygulama bildirim simgelerini gizle||Скрыть значки уведомлений слева
+下拉仍可查看通知||Notifications stay visible in the shade||Bildirimler panelde görünmeye devam eder||Уведомления остаются в шторке
+通知图标跟随时钟大小||Scale notification icons with clock||Bildirim simgelerini saat boyutuna uyarla||Масштаб значков уведомлений по часам
+保留应用图标的原有图案和颜色||Keeps app icon art and colors||Uygulama simgelerinin resmini ve rengini korur||Сохраняет рисунок и цвет значков приложений
+通知图标比例||Notification icon scale||Bildirim simgesi oranı||Масштаб значка уведомлений
+电池内显示闪电||Show bolt inside battery||Pil içinde şimşek göster||Показывать молнию в батарее
+需使用横向电池，并将百分比设为电池内显示||Needs the horizontal battery with the percentage shown inside||Yatay pil ve pil içinde yüzde gerekir||Нужна горизонтальная батарея с процентом внутри
+电池苹果字体||Battery Apple font||Pil Apple yazısı||Шрифт Apple для батареи
+电池内外的电量百分比使用 SF Pro||Uses SF Pro for the battery percentage inside and outside||Pil içi ve dışı yüzde için SF Pro kullanır||Процент батареи внутри и снаружи использует SF Pro
+电量||Battery||Pil||Батарея
+隐藏信号角标||Hide signal badges||Sinyal rozetlerini gizle||Скрыть метки сигнала
+隐藏单卡和双卡的制式小字及漫游 R||Hides the small network label for single and dual SIM and the roaming R||Tek ve çift SIM ağ yazısını ve dolaşım R'sini gizler||Скрывает мелкую надпись сети для одной и двух SIM и значок роуминга R
+大号网络制式||Large network label||Büyük ağ etiketi||Крупная надпись сети
+仅使用移动数据时显示 4G、5G 等制式||Shows 4G, 5G and other labels on mobile data only||Yalnız mobil veride 4G, 5G gibi etiketleri gösterir||Показывает 4G, 5G и другие надписи только в мобильной сети
+4G / 5G 苹果字体||4G / 5G Apple font||4G / 5G Apple yazısı||Шрифт Apple для 4G / 5G
+大号网络制式使用 SF Pro||Uses SF Pro for the large network label||Büyük ağ etiketi için SF Pro kullanır||Крупная надпись сети использует SF Pro
+隐藏流量箭头||Hide data arrows||Veri oklarını gizle||Скрыть стрелки трафика
+隐藏移动数据的收发指示||Hides mobile data activity arrows||Mobil veri oklarını gizler||Скрывает стрелки передачи мобильных данных
+合并 VPN 标记||Merge VPN badge||VPN rozetini birleştir||Объединить значок VPN
+只在连接 Wi-Fi 时显示钥匙角标||Shows the key badge only while connected to Wi-Fi||Anahtar rozetini yalnız Wi-Fi'dayken gösterir||Показывает значок ключа только при Wi-Fi
+沉浸式横条||Immersive gesture bar||Tam ekran hareket çubuğu||Иммерсивная полоса жестов
+让应用内容延伸到底部。切换开关后需重启系统界面||Extends app content to the bottom. Restart System UI after switching.||Uygulama içeriğini alta uzatır. Açıp kapattıktan sonra System UI'yı yeniden başlatın.||Растягивает контент до низа. После переключения перезапустите System UI.
+连接系统界面后可设置||Available after connecting System UI||System UI bağlanınca ayarlanabilir||Доступно после подключения System UI
+横条长度||Bar length||Çubuk uzunluğu||Длина полосы
+距屏幕底部||Gap from bottom||Alttan boşluk||Отступ от низа
+应用||Apply||Uygula||Применить
+预览||Preview||Önizle||Просмотр
+多项同时生效时，按列表顺序只显示一个图标。||When several options are active, only one icon shows in list order.||Birden fazla seçenek açıksa listedeki sırayla yalnız bir simge görünür.||Если активно несколько, показывается один значок по порядку списка.
+取消||Cancel||İptal||Отмена
+自选图标优先于定位，其他已勾选的状态可替换它。||The idle icon takes priority over location; other checked states can replace it.||Boşta simgesi konumdan önce gelir; diğer seçili durumlar onu değiştirebilir.||Значок покоя важнее геолокации; другие отмеченные состояния могут его заменить.
+跟随系统||System||Sistem||Системный
+语言||Language||Dil||Язык
+时钟自定义||Clock adjustments||Saat ayarları||Настройка часов
+字号和边距默认跟随系统。字重 400 为常规，700 为粗体。改完字号请统一重启一次系统界面。||Font size and margins follow the system by default. Weight 400 is regular, 700 is bold. Restart System UI once after changing the font size.||Yazı boyutu ve boşluklar varsayılan olarak sistemi izler. 400 normal, 700 kalın. Boyutu değiştirdikten sonra System UI'yı bir kez yeniden başlatın.||Размер и отступы по умолчанию как в системе. 400 — обычный, 700 — жирный. После смены размера перезапустите System UI.
+图标大小||Icon size||Simge boyutu||Размер значков
+整体比例与单项比例相乘，电量数字和闪电随电池缩放。||Overall scale multiplies each item. Battery digits and bolt scale with the battery.||Genel oran her öğeyle çarpılır. Pil rakamları ve şimşek pille ölçeklenir.||Общий масштаб умножается на каждый элемент. Цифры и молния масштабируются с батареей.
+图标间距||Icon spacing||Simge aralığı||Интервалы значков
+负值使图标靠近。使用移动数据时可查看大号制式间距。||Negative values bring icons closer. Use mobile data to see the large label gap.||Negatif değerler simgeleri yaklaştırır. Büyük etiket aralığını görmek için mobil veri kullanın.||Отрицательные значения сближают значки. Для зазора с крупной надписью включите мобильные данные.
+右侧图标边距||Right icon margins||Sağ simge boşlukları||Отступы значков справа
+每格 0.1 dp。增加上边距向下移，增加左边距向右移，相反方向的边距会互相抵消。||Each step is 0.1 dp. More top moves down, more left moves right; opposite margins cancel out.||Her adım 0.1 dp. Üst artışı aşağı, sol artışı sağa kaydırır; zıt boşluklar birbirini götürür.||Шаг 0,1 dp. Больше сверху — ниже, больше слева — правее; противоположные отступы компенсируют друг друга.
+布局调节||Layout tuning||Düzen ayarı||Настройка макета
+默认||Default||Varsayılan||По умолчанию
+字号已保存。若未刷新，请完成所有调整后再重启一次系统界面。||Font size saved. If it did not refresh, finish all changes and restart System UI once.||Yazı boyutu kaydedildi. Yenilenmediyse tüm değişiklikleri bitirip System UI'yı bir kez yeniden başlatın.||Размер сохранён. Если не обновилось, завершите настройку и перезапустите System UI.
+仅预览，连接 LSPosed 并勾选系统界面后可应用。||Preview only. Connect LSPosed and enable System UI scope to apply.||Yalnız önizleme. Uygulamak için LSPosed bağlayın ve System UI kapsamını açın.||Только просмотр. Подключите LSPosed и включите область System UI.
+· 全部为默认值||· All defaults||· Tümü varsayılan||· Всё по умолчанию
+全部默认||All defaults||Tümü varsayılan||Всё по умолчанию
+LSPosed 模块||LSPosed module||LSPosed modülü||Модуль LSPosed
+作者||Author||Geliştirici||Автор
+打开 GitHub 项目||Open GitHub project||GitHub projesini aç||Открыть проект GitHub
+项目地址||Project URL||Proje adresi||Адрес проекта
+检测更新||Check for updates||Güncellemeleri denetle||Проверить обновления
+界面配色||Interface colors||Arayüz renkleri||Цвета интерфейса
+蓝白||Blue and white||Mavi beyaz||Сине-белая
+黑白||Black and white||Siyah beyaz||Чёрно-белая
+运行环境||Environment||Ortam||Среда
+当前机型||Device||Cihaz||Устройство
+系统版本||System version||Sistem sürümü||Версия системы
+框架版本||Framework version||Çerçeve sürümü||Версия фреймворка
+收集适配信息||Collect diagnostics||Tanılama topla||Собрать диагностику
+已导出报告||Report exported||Rapor dışa aktarıldı||Отчёт экспортирован
+导出报告||Export report||Raporu dışa aktar||Экспортировать отчёт
+导出失败，请检查系统文件权限或改用 TXT||Export failed. Check storage permission or use TXT.||Dışa aktarma başarısız. Depolama iznini denetleyin veya TXT kullanın.||Ошибка экспорта. Проверьте доступ к файлам или используйте TXT.
+报告已变更，请重新导出||Report changed. Export again.||Rapor değişti. Yeniden dışa aktarın.||Отчёт изменился. Экспортируйте снова.
+正在检查运行状态…||Checking status…||Durum denetleniyor…||Проверка состояния…
+已关闭自动检查||Auto check off||Otomatik denetim kapalı||Автопроверка выкл.
+异常时自动收集||Collect automatically on error||Hata olursa otomatik topla||Сбор при ошибке
+打开应用时检查框架、作用域和系统界面，异常时保留最近一份报告。||Checks the framework, scope and System UI on launch and keeps the latest report on errors.||Açılışta çerçeve, kapsam ve System UI'yı denetler; hata olursa son raporu saklar.||Проверяет фреймворк, область и System UI при запуске и сохраняет последний отчёт при ошибках.
+立即收集||Collect now||Şimdi topla||Собрать сейчас
+出现问题后请尽快收集，再导出 TXT。重启系统界面会清空该进程的运行事件。||Collect soon after a problem, then export TXT. Restarting System UI clears its in-memory events.||Sorundan sonra hemen toplayıp TXT dışa aktarın. System UI yeniden başlayınca olaylar silinir.||Соберите после проблемы и экспортируйте TXT. Перезапуск System UI очищает события процесса.
+本地报告||Local report||Yerel rapor||Локальный отчёт
+导出 TXT||Export TXT||TXT dışa aktar||Экспорт TXT
+复制||Copy||Kopyala||Копировать
+适配报告||Diagnostics report||Tanılama raporu||Отчёт диагностики
+已复制报告||Report copied||Rapor kopyalandı||Отчёт скопирован
+清除||Clear||Temizle||Очистить
+清除本地报告和事件？||Clear local report and events?||Yerel rapor ve olaylar silinsin mi?||Очистить отчёт и события?
+确认清除||Clear||Temizle||Очистить
+导出完整适配包 · ZIP||Export full package · ZIP||Tam paketi dışa aktar · ZIP||Экспорт полного пакета · ZIP
+导出完整适配包？||Export full package?||Tam paket dışa aktarılsın mı?||Экспортировать полный пакет?
+选择保存位置||Choose save location||Kayıt konumunu seç||Выберите место сохранения
+点击「立即收集」可生成并查看报告。||Tap Collect now to create and view a report.||Rapor oluşturmak için Şimdi topla'ya dokunun.||Нажмите «Собрать сейчас», чтобы создать отчёт.
+正在读取系统界面状态…||Reading System UI state…||System UI durumu okunuyor…||Чтение состояния System UI…
+尚无报告||No report yet||Henüz rapor yok||Отчёта пока нет
+  ·  扫描接口中…||  ·  Scanning interfaces…||  ·  Arayüzler taranıyor…||  ·  Сканирование интерфейсов…
+打开导出器||Open exporter||Dışa aktarıcıyı aç||Открыть экспорт
+未找到文件选择器，请使用复制||No file picker found. Use Copy.||Dosya seçici bulunamadı. Kopyala'yı kullanın.||Файловый менеджер не найден. Используйте «Копировать».
+推荐||Featured||Önerilen||Рекомендуем
+社区||Community||Topluluk||Сообщество
+我的||My||Benim||Мои
+未连接系统界面。可以浏览预设，应用前请检查 LSPosed 作用域。||System UI is not connected. You can browse presets; check LSPosed scope before applying.||System UI bağlı değil. Ön ayarlara bakabilirsiniz; uygulamadan önce LSPosed kapsamını denetleyin.||System UI не подключён. Пресеты доступны для просмотра; проверьте область LSPosed перед применением.
+预设列表暂时无法读取。||Preset list is currently unreadable.||Ön ayar listesi şu an okunamıyor.||Список пресетов сейчас недоступен.
+正在获取推荐预设…||Loading featured presets…||Önerilen ön ayarlar alınıyor…||Загрузка рекомендуемых пресетов…
+暂无推荐预设，可以去「社区」看看。||No featured presets yet. Check Community.||Henüz önerilen ön ayar yok. Topluluk'a bakın.||Рекомендуемых пресетов пока нет. Загляните в «Сообщество».
+推荐暂未刷新，点击重试||Featured not refreshed. Tap to retry.||Önerilenler yenilenmedi. Yeniden denemek için dokunun.||Рекомендуемые не обновились. Нажмите, чтобы повторить.
+正在上传…||Uploading…||Yükleniyor…||Отправка…
+上传当前预设||Upload current preset||Geçerli ön ayarı yükle||Отправить текущий пресет
+刷新中…||Refreshing…||Yenileniyor…||Обновление…
+刷新||Refresh||Yenile||Обновить
+正在获取社区预设…||Loading community presets…||Topluluk ön ayarları alınıyor…||Загрузка пресетов сообщества…
+ 可在「我的」中保存并分享预设文件。|| You can save and share preset files in My.|| Benim bölümünde ön ayar dosyası kaydedip paylaşabilirsiniz.|| Вы можете сохранять и делиться файлами пресетов в «Мои».
+ 以下为上次更新的预设。|| Showing presets from the last update.|| Son güncellemedeki ön ayarlar gösteriliyor.|| Показаны пресеты с прошлого обновления.
+还没有公开预设。欢迎分享你的布局。||No public presets yet. Share your layout.||Henüz herkese açık ön ayar yok. Düzeninizi paylaşın.||Публичных пресетов пока нет. Поделитесь своим макетом.
+保存当前布局||Save current layout||Geçerli düzeni kaydet||Сохранить текущий макет
+导入预设||Import preset||Ön ayar içe aktar||Импортировать пресет
+我的发布||My uploads||Paylaşımlarım||Мои публикации
+还没有保存或收藏的预设。||No saved or favorite presets yet.||Henüz kayıtlı veya favori ön ayar yok.||Пока нет сохранённых или избранных пресетов.
+本地保存||Saved locally||Yerel kayıtlı||Сохранённые локально
+应用前备份 · 最近 5 次||Backup before apply · last 5||Uygulamadan önce yedek · son 5||Резервная копия · последние 5
+已收藏||Saved||Kaydedildi||В избранном
+  ·  同机型||  ·  Same model||  ·  Aynı model||  ·  Та же модель
+查看详情||View details||Ayrıntıları gör||Подробнее
+删除||Delete||Sil||Удалить
+取消收藏||Remove from favorites||Favoriden çıkar||Убрать из избранного
+收藏||Save||Kaydet||В избранное
+分享||Share||Paylaş||Поделиться
+分享预设||Share preset||Ön ayarı paylaş||Поделиться пресетом
+导出 JSON 文件||Export JSON file||JSON dosyası dışa aktar||Экспорт JSON
+分享 JSON 文本||Share JSON text||JSON metnini paylaş||Поделиться текстом JSON
+恢复||Restore||Geri yükle||Восстановить
+编辑||Edit||Düzenle||Изменить
+修改名称或昵称||Change name or nickname||Ad veya takma adı değiştir||Изменить имя или ник
+用当前布局更新||Update with current layout||Geçerli düzenle güncelle||Обновить текущим макетом
+取消推荐||Remove featured||Öneriden kaldır||Убрать из рекомендуемых
+设为推荐||Set featured||Önerilen yap||Сделать рекомендуемым
+确认删除||Delete||Sil||Удалить
+预设详情||Preset details||Ön ayar ayrıntıları||Детали пресета
+选择 JSON 文件||Choose JSON file||JSON dosyası seç||Выбрать JSON-файл
+粘贴 JSON 文本||Paste JSON text||JSON metni yapıştır||Вставить текст JSON
+粘贴预设||Paste preset||Ön ayarı yapıştır||Вставить пресет
+导入||Import||İçe aktar||Импортировать
+在这里粘贴预设||Paste preset here||Ön ayarı buraya yapıştır||Вставьте пресет сюда
+保存||Save||Kaydet||Сохранить
+方案名称||Preset name||Ön ayar adı||Название пресета
+作者昵称（可选）||Author nickname (optional)||Yazar takma adı (isteğe bağlı)||Ник автора (необязательно)
+匿名||Anonymous||Anonim||Анонимно
+分享到社区||Share to community||Topluluğa paylaş||Поделиться в сообществе
+编辑公开预设||Edit public preset||Herkese açık ön ayarı düzenle||Изменить публичный пресет
+确认上传||Upload||Yükle||Отправить
+保存更改||Save changes||Değişiklikleri kaydet||Сохранить изменения
+名称或昵称包含不允许的字符或词语||Name or nickname contains forbidden characters or words||Ad veya takma ad izin verilmeyen karakter ya da sözcük içeriyor||Имя или ник содержит запрещённые символы или слова
+方案名称（可选）||Preset name (optional)||Ön ayar adı (isteğe bağlı)||Название пресета (необязательно)
+公开昵称（留空匿名）||Public nickname (blank = anonymous)||Herkese açık takma ad (boş = anonim)||Публичный ник (пусто = аноним)
+返回||Back||Geri||Назад
+重启系统界面||Restart System UI||System UI'yı yeniden başlat||Перезапустить System UI
+关机||Shut down||Kapat||Выключить
+时钟大小||Clock size||Saat boyutu||Размер часов
+字体粗细||Font weight||Yazı kalınlığı||Толщина шрифта
+上边距||Top margin||Üst boşluk||Верхний отступ
+下边距||Bottom margin||Alt boşluk||Нижний отступ
+左边距||Left margin||Sol boşluk||Левый отступ
+右边距||Right margin||Sağ boşluk||Правый отступ
+整体大小||Overall size||Genel boyut||Общий размер
+信号||Signal||Sinyal||Сигнал
+电池||Battery||Pil||Батарея
+信号与 Wi-Fi||Signal to Wi-Fi||Sinyal - Wi-Fi||Сигнал — Wi-Fi
+Wi-Fi 与电池||Wi-Fi to battery||Wi-Fi - pil||Wi-Fi — батарея
+信号与大号制式||Signal to large label||Sinyal - büyük etiket||Сигнал — крупная надпись
+大号制式与电池||Large label to battery||Büyük etiket - pil||Надпись — батарея
+图标上边距||Icons top margin||Simgeler üst boşluğu||Верхний отступ значков
+图标下边距||Icons bottom margin||Simgeler alt boşluğu||Нижний отступ значков
+图标左边距||Icons left margin||Simgeler sol boşluğu||Левый отступ значков
+图标右边距||Icons right margin||Simgeler sağ boşluğu||Правый отступ значков
+4G / 5G 字重||4G / 5G weight||4G / 5G kalınlığı||Толщина 4G / 5G
+横条底部间距||Bar bottom gap||Çubuk alt boşluğu||Нижний отступ полосы
+开启||On||Açık||Вкл.
+爱心||Heart||Kalp||Сердце
+星星||Star||Yıldız||Звезда
+个人||Person||Kişi||Человек
+工作||Work||İş||Работа
+睡眠||Sleep||Uyku||Сон
+驾驶||Drive||Sürüş||Вождение
+游戏||Game||Oyun||Игра
+飞机||Airplane||Uçak||Самолёт
+勿扰||Do Not Disturb||Rahatsız etmeyin||Не беспокоить
+静音||Silent||Sessiz||Без звука
+定位||Location||Konum||Геолокация
+闹钟||Alarm||Alarm||Будильник
+耳机||Headset||Kulaklık||Наушники
+蓝牙||Bluetooth||Bluetooth||Bluetooth
+振动||Vibrate||Titreşim||Вибрация
+选择应用内容||Choose what to apply||Uygulanacakları seç||Выберите, что применить
+应用已选||Apply selected||Seçilenleri uygula||Применить выбранное
+机型或显示密度与当前设备不同，效果可能有差异。||Model or density differs from this device; results may vary.||Model veya yoğunluk bu cihazdan farklı; sonuç değişebilir.||Модель или плотность отличаются от устройства; результат может отличаться.
+未选择任何内容||Nothing selected||Hiçbir şey seçilmedi||Ничего не выбрано
+未连接 LSPosed||LSPosed not connected||LSPosed bağlı değil||LSPosed не подключён
+请先连接 LSPosed||Connect LSPosed first||Önce LSPosed bağlayın||Сначала подключите LSPosed
+当前设置与预设一致||Current settings already match this preset||Geçerli ayarlar bu ön ayarla aynı||Текущие настройки совпадают с пресетом
+未能更新收藏||Failed to update favorites||Favoriler güncellenemedi||Не удалось обновить избранное
+已取消收藏||Removed from favorites||Favoriden çıkarıldı||Убрано из избранного
+已收藏到「我的」||Saved to My||Benim'e kaydedildi||Сохранено в «Мои»
+无法读取收藏||Failed to read favorites||Favoriler okunamadı||Не удалось прочитать избранное
+请检查 LSPosed 连接和系统界面作用域||Check the LSPosed connection and System UI scope||LSPosed bağlantısını ve System UI kapsamını denetleyin||Проверьте подключение LSPosed и область System UI
+自动备份||Auto backup||Otomatik yedek||Авторезервная копия
+备份失败，未应用预设||Backup failed. Preset not applied.||Yedekleme başarısız. Ön ayar uygulanmadı.||Ошибка резервной копии. Пресет не применён.
+未能保存布局，请检查 LSPosed 连接||Failed to save layout. Check the LSPosed connection.||Düzen kaydedilemedi. LSPosed bağlantısını denetleyin.||Не удалось сохранить макет. Проверьте LSPosed.
+已应用，原布局已备份||Applied. Previous layout backed up.||Uygulandı. Önceki düzen yedeklendi.||Применено. Прежний макет сохранён.
+已应用。若字号未刷新，请完成所有调整后再重启一次系统界面。||Applied. If font size did not refresh, finish all changes and restart System UI once.||Uygulandı. Yazı boyutu yenilenmediyse tüm değişiklikleri bitirip System UI'yı bir kez yeniden başlatın.||Применено. Если размер шрифта не обновился, завершите настройку и перезапустите System UI.
+应用预设||Apply preset||Ön ayarı uygula||Применить пресет
+未能应用预设，请检查备份和 LSPosed 连接||Failed to apply preset. Check backup and LSPosed connection.||Ön ayar uygulanamadı. Yedeği ve LSPosed bağlantısını denetleyin.||Не удалось применить пресет. Проверьте копию и LSPosed.
+预设内容无效，未导入||Invalid preset. Not imported.||Geçersiz ön ayar. İçe aktarılmadı.||Некорректный пресет. Не импортирован.
+该预设已保存||Preset already saved||Ön ayar zaten kayıtlı||Пресет уже сохранён
+保存失败||Save failed||Kaydetme başarısız||Ошибка сохранения
+已保存至「我的」||Saved to My||Benim'e kaydedildi||Сохранено в «Мои»
+请检查预设名称、作者或参数||Check the preset name, author or parameters||Ön ayar adını, yazarı veya değerleri denetleyin||Проверьте имя, автора и параметры пресета
+删除失败||Delete failed||Silme başarısız||Ошибка удаления
+无法分享预设||Failed to share preset||Ön ayar paylaşılamadı||Не удалось поделиться пресетом
+未找到文件选择器||No file picker found||Dosya seçici bulunamadı||Файловый менеджер не найден
+无法导出预设||Failed to export preset||Ön ayar dışa aktarılamadı||Не удалось экспортировать пресет
+请选择文档文件||Choose a document file||Bir belge dosyası seçin||Выберите файл документа
+已导出 JSON 文件，可分享给其他用户||JSON file exported. You can share it.||JSON dosyası dışa aktarıldı. Paylaşabilirsiniz.||Файл JSON экспортирован. Им можно поделиться.
+无法导入，请选择有效的预设 JSON 文件||Import failed. Choose a valid preset JSON file.||İçe aktarma başarısız. Geçerli bir ön ayar JSON dosyası seçin.||Ошибка импорта. Выберите корректный JSON-файл пресета.
+导出失败||Export failed||Dışa aktarma başarısız||Ошибка экспорта
+请稍后重试||Try again later||Sonra yeniden deneyin||Попробуйте позже
+已分享到社区||Shared to community||Topluluğa paylaşıldı||Опубликовано в сообществе
+已更新预设||Preset updated||Ön ayar güncellendi||Пресет обновлён
+已取消推荐||Removed from featured||Öneriden kaldırıldı||Убрано из рекомендуемых
+已设为推荐||Set as featured||Önerilen yapıldı||Сделано рекомендуемым
+已删除公开预设||Public preset deleted||Herkese açık ön ayar silindi||Публичный пресет удалён
+当前社区暂不支持这些参数||The community does not support these parameters yet||Topluluk bu değerleri henüz desteklemiyor||Сообщество пока не поддерживает эти параметры
+请刷新社区后重试||Refresh the community and retry||Topluluğu yenileyip yeniden deneyin||Обновите сообщество и повторите
+社区暂时不可用（||Community unavailable (||Topluluk kullanılamıyor (||Сообщество недоступно (
+），请稍后刷新。||). Refresh later.||). Sonra yenileyin.||). Обновите позже.
+方案名称、昵称、机型、系统版本、显示密度、布局参数和显示设置将公开，请勿填写个人信息。||Preset name, nickname, model, system version, density, layout parameters and display settings become public. Do not enter personal data.||Ön ayar adı, takma ad, model, sistem sürümü, yoğunluk, düzen ayarları ve görünüm ayarları herkese açık olur. Kişisel bilgi yazmayın.||Название, ник, модель, версия системы, плотность, параметры макета и настройки отображения станут публичными. Не указывайте личные данные.
+方案名称、昵称、机型、系统版本、显示密度和布局参数将公开，请勿填写个人信息。||Preset name, nickname, model, system version, density and layout parameters become public. Do not enter personal data.||Ön ayar adı, takma ad, model, sistem sürümü, yoğunluk ve düzen ayarları herkese açık olur. Kişisel bilgi yazmayın.||Название, ник, модель, версия системы, плотность и параметры макета станут публичными. Не указывайте личные данные.
+匿名上传会公开方案名称、机型、系统版本、显示密度和布局参数。||Anonymous upload publishes the preset name, model, system version, density and layout parameters.||Anonim yükleme ön ayar adını, modeli, sistem sürümünü, yoğunluğu ve düzen ayarlarını herkese açar.||Анонимная отправка публикует название, модель, версию системы, плотность и параметры макета.
+更新后将取消推荐，需重新审核。||Updating removes featured status; review is needed again.||Güncelleme önerilen durumunu kaldırır; yeniden inceleme gerekir.||После обновления рекомендация снимается; нужна повторная проверка.
+仅本机可编辑或删除。卸载或清除应用数据会失去管理权限。||Only this device can edit or delete it. Uninstalling or clearing app data loses control.||Yalnız bu cihaz düzenleyip silebilir. Uygulamayı kaldırmak veya verileri temizlemek yönetimi kaybettirir.||Редактировать и удалять можно только с этого устройства. Удаление приложения или данных лишит управления.
+请刷新社区后再上传 4G / 5G 大小||Refresh the community before uploading 4G / 5G size||4G / 5G boyutunu yüklemeden önce topluluğu yenileyin||Обновите сообщество перед отправкой размера 4G / 5G
+当前社区还不支持右侧图标边距，请先导出文件分享||The community does not support right icon margins yet. Export a file to share.||Topluluk sağ simge boşluklarını desteklemiyor. Paylaşmak için dosya dışa aktarın.||Сообщество пока не поддерживает правые отступы значков. Экспортируйте файл.
+使用 ${p.uses} 次  ·  收藏 ${p.stars} 次||Used ${p.uses} times  ·  Saved ${p.stars} times||${p.uses} kez kullanıldı  ·  ${p.stars} kez kaydedildi||Использований: ${p.uses}  ·  Сохранений: ${p.stars}
+布局参数||Layout parameters||Düzen parametreleri||Параметры макета
+显示设置||Display settings||Görünüm ayarları||Настройки отображения
+· 旧版预设未保存显示设置||· Legacy preset has no display settings||· Eski ön ayarda görünüm ayarı yok||· Старый пресет без настроек отображения
+· 未保存显示设置||· No display settings saved||· Görünüm ayarı kaydedilmedi||· Настройки отображения не сохранены
+未保存显示设置||No display settings saved||Görünüm ayarı kaydedilmedi||Настройки отображения не сохранены
+检查结果||Check result||Denetim sonucu||Результат проверки
+运行环境||Environment||Ortam||Среда
+模块设置||Module settings||Modül ayarları||Настройки модуля
+系统界面反馈||System UI feedback||System UI geri bildirimi||Ответ System UI
+手动收集||Manual collection||Elle toplama||Ручной сбор
+自动诊断||Auto diagnostics||Otomatik tanılama||Автодиагностика
+手动||Manual||Elle||Вручную
+自动||Auto||Otomatik||Авто
+系统版本||System version||Sistem sürümü||Версия системы
+系统界面||System UI||System UI||System UI
+适配检查||Compatibility check||Uyumluluk denetimi||Проверка совместимости
+框架||Framework||Çerçeve||Фреймворк
+安全补丁||Security patch||Güvenlik yaması||Патч безопасности
+显示密度||Display density||Ekran yoğunluğu||Плотность экрана
+尚未取得接口匹配结果||No interface match result yet||Arayüz eşleşme sonucu yok||Результат соответствия интерфейсов ещё не получен
+无法读取||Unavailable||Okunamadı||Не удалось прочитать
+本机设置||Local settings||Yerel ayarlar||Локальные настройки
+本机||Local||Yerel||Локально
+系统界面已响应 · 接口匹配||System UI responded · interfaces matched||System UI yanıt verdi · eşleşen arayüz||System UI ответил · интерфейсов
+未匹配到兼容接口||No compatible interfaces matched||Uyumlu arayüz eşleşmedi||Совместимые интерфейсы не найдены
+读取失败||Read failed||Okuma başarısız||Ошибка чтения
+内置图标=||Built-in icons=||Yerleşik simgeler=||Встроенные значки=
+小字隐藏=||Small labels hidden=||Küçük yazılar gizli=||Мелкие надписи скрыты=
+制式大字=||Large network label=||Büyük ağ etiketi=||Крупная надпись сети=
+箭头隐藏=||Arrows hidden=||Oklar gizli=||Стрелки скрыты=
+VPN 合并=||VPN merge=||VPN birleştirme=||Объединение VPN=
+制式苹果字体=||Network Apple font=||Ağ Apple yazısı=||Шрифт Apple для сети=
+电池苹果字体=||Battery Apple font=||Pil Apple yazısı=||Шрифт Apple для батареи=
+沉浸式横条=||Immersive bar=||Tam ekran çubuk=||Иммерсивная полоса=
+长度=||Length=||Uzunluk=||Длина=
+底部间距=||Bottom gap=||Alt boşluk||Нижний отступ=
+充电图标=||Charging icon=||Şarj simgesi=||Значок зарядки=
+内置||Inside||Dahili||Встроенный
+外置||Outside||Harici||Внешний
+时钟后图标=||Clock-side icons=||Saat yanı simgeleri=||Значки рядом с часами=
+定位自动补位=||Auto location=||Otomatik konum=||Авто геолокация=
+空闲图标=||Idle icon=||Boşta simgesi=||Значок в покое=
+专注联动=||Focus sync=||Odak eşlemesi=||Связь с фокусом=
+胶囊=||Capsules=||Kapsüller=||Капсулы=
+图标动画=||Icon animation=||Simge animasyonu=||Анимация значков=
+隐藏通知图标=||Hide notification icons=||Bildirim simgelerini gizle||Значки уведомлений скрыты=
+、||, ||, ||, 
+运行事件 · 本地时间 · 已淘汰 ||Events · local time · dropped ||Olaylar · yerel saat · düşürülen ||События · местное время · удалено 
+捕获异常 · 同位置同类型合并 · 已淘汰 ||Caught errors · merged by site and type · dropped ||Yakalanan hatalar · aynı yer ve tür birleştirildi · düşürülen ||Ошибки · объединены по месту и типу · удалено 
+无||None||Yok||Нет
+样本||samples||örnek||примеров
+（堆栈已省略）|| (stack omitted)|| (yığın izi kısaltıldı)|| (стек скрыт)
+（异常链已截断）|| (cause chain truncated)|| (neden zinciri kısaltıldı)|| (цепочка причин обрезана)
+[循环引用]||[cycle]||[döngü]||[цикл]
+历史退出 · 系统记录||Exit history · system records||Çıkış geçmişi · sistem kayıtları||История выходов · системные записи
+Java 崩溃||Java crash||Java çökmesi||Сбой Java
+原生崩溃||Native crash||Yerel çökme||Нативный сбой
+内存不足||Low memory||Yetersiz bellek||Мало памяти
+信号终止||Killed by signal||Sinyalle sonlandırıldı||Завершено сигналом
+用户请求||User request||Kullanıcı isteği||Запрос пользователя
+原因码||Reason code||Neden kodu||Код причины
+状态码=||status=||durum kodu=||код состояния=
+读取退出记录受限||Exit records unavailable||Çıkış kayıtları okunamadı||Записи о выходах недоступны
+读取退出记录尚未读取||Process exit records not read yet||Süreç çıkış kayıtları henüz okunmadı||Записи о выходах ещё не прочитаны
+应用未捕获异常||Uncaught app error||Uygulamada yakalanmayan hata||Необработанная ошибка приложения
+应用||App||Uygulama||Приложение
+进程退出记录尚未读取||Process exit records not read yet||Süreç çıkış kayıtları henüz okunmadı||Записи о выходах ещё не прочитаны
+系统界面静态扫描 · com.android.systemui||System UI static scan · com.android.systemui||System UI statik taraması · com.android.systemui||Статическое сканирование System UI · com.android.systemui
+未找到||Not found||Bulunamadı||Не найдено
+资源不可用||Resources unavailable||Kaynaklar kullanılamıyor||Ресурсы недоступны
+超出扫描限制||Exceeds scan limit||Tarama sınırını aşıyor||Превышен лимит сканирования
+读取失败||Read failed||Okuma başarısız||Ошибка чтения
+无法读取系统 APK||Cannot read system APK||Sistem APK okunamadı||Не удалось прочитать APK системы
+制式模型||Network models||Ağ modelleri||Модели сети
+无命名匹配||No named match||Adlandırılmış eşleşme yok||Именованных совпадений нет
+候选类与方法 · DEX 签名||Candidate classes and methods · DEX signatures||Aday sınıflar ve metotlar · DEX imzaları||Классы и методы-кандидаты · подписи DEX
+已截断，更多细节见适配包。||Truncated. See the full package for details.||Kısaltıldı. Ayrıntılar için tam pakete bakın.||Обрезано. Подробности в полном пакете.
+扫描受限||Scan limited||Tarama sınırlı||Сканирование ограничено
+约||about||yaklaşık||около
+容量未知||Size unknown||Boyut bilinmiyor||Размер неизвестен
+前台页面||Foreground page||Ön plan sayfası||Открытая страница
+设置|Settings||Ayarlar||Настройки
+更新检查||Update check||Güncelleme denetimi||Проверка обновлений
+预览来源||Preview source||Önizleme kaynağı||Источник предпросмотра
+异常||Error||Hata||Ошибка
+写入成功||Write succeeded||Yazma başarılı||Запись выполнена
+本机网络预览||Local network preview||Yerel ağ önizlemesi||Локальный обзор сети
+读取保护状态||Read protection state||Koruma durumu okundu||Состояние защиты прочитано
+字体加载||Font loading||Yazı tipi yükleniyor||Загрузка шрифта
+检查更新||Check for updates||Güncellemeleri denetle||Проверить обновления
+获取成功||Fetch succeeded||Alma başarılı||Получено
+获取失败||Fetch failed||Alma başarısız||Ошибка получения
+预设会保存 19 项布局参数和 25 项显示设置。社区上传前会明确展示公开内容，保存和导入不会自动上传。||Presets store 19 layout parameters and 25 display settings. Public content is shown before uploading to the community. Saving and importing never uploads automatically.||Ön ayarlar 19 düzen parametresi ve 25 görünüm ayarı saklar. Topluluğa yüklemeden önce herkese açık içerik gösterilir. Kaydetme ve içe aktarma otomatik yüklemez.||Пресеты хранят 19 параметров макета и 25 настроек отображения. Перед отправкой в сообщество публичные данные показываются. Сохранение и импорт не отправляют данные автоматически.
+预设会保存布局参数和显示设置。当前社区只接收布局参数，保存和导入不会自动上传。||Presets store layout parameters and display settings. This community accepts layout parameters only. Saving and importing never uploads automatically.||Ön ayarlar düzen parametreleri ve görünüm ayarları saklar. Bu topluluk yalnız düzen parametrelerini kabul eder. Kaydetme ve içe aktarma otomatik yüklemez.||Пресеты хранят параметры макета и настройки отображения. Это сообщество принимает только параметры макета. Сохранение и импорт не отправляют данные автоматически.
+同机型方案优先展示。预设包含布局和显示设置，使用次数按实际应用布局统计。||Same-model presets are shown first. Presets include layout and display settings. Use counts track applied layouts.||Aynı model ön ayarları önce gösterilir. Ön ayarlar düzen ve görünüm ayarlarını içerir. Kullanım sayısı uygulanan düzeni sayar.||Пресеты для той же модели показываются первыми. Пресеты содержат макет и настройки отображения. Счётчик учитывает применённые макеты.
+同机型方案优先展示。社区公开布局参数，使用次数按实际应用布局统计。||Same-model presets are shown first. The community publishes layout parameters. Use counts track applied layouts.||Aynı model ön ayarları önce gösterilir. Topluluk düzen parametrelerini paylaşır. Kullanım sayısı uygulanan düzeni sayar.||Пресеты для той же модели показываются первыми. Сообщество публикует параметры макета. Счётчик учитывает применённые макеты.
+当前社区仅支持匿名上传，暂不支持右侧图标边距和使用统计。||This community supports anonymous uploads only and does not support right icon margins or use counts yet.||Bu topluluk yalnız anonim yüklemeyi destekler; sağ simge boşlukları ve kullanım sayısı henüz desteklenmiyor.||Это сообщество поддерживает только анонимную отправку; правые отступы значков и счётчик пока недоступны.
+预览跟随本机当前状态。应用前会自动备份布局，可在「我的」中恢复。||The preview follows the local state. The layout is backed up before applying and can be restored in My.||Önizleme yerel durumu izler. Uygulamadan önce düzen yedeklenir; Benim bölümünden geri yüklenebilir.||Просмотр следует локальному состоянию. Перед применением макет копируется; восстановить можно в «Мои».
+报告仅保存在本机，不自动上传。包含设备、框架、设置、网络状态、布局与字体、近期事件、异常堆栈和进程退出原因。不会采集通知正文、网络名称、IP 或设备序列号。||Reports stay on this device and are not uploaded. They include device, framework, settings, network state, layout and fonts, recent events, error stacks and process exit reasons. Notification content, network names, IP addresses and serial numbers are never collected.||Raporlar yalnız bu cihazda kalır, otomatik yüklenmez. Cihaz, çerçeve, ayarlar, ağ durumu, düzen ve yazı tipleri, son olaylar, hata yığınları ve süreç çıkış nedenlerini içerir. Bildirim içeriği, ağ adları, IP veya seri numarası toplanmaz.||Отчёты остаются на устройстве и не отправляются. Они содержат устройство, фреймворк, настройки, состояние сети, макет и шрифты, последние события, стеки ошибок и причины выхода процессов. Текст уведомлений, имена сетей, IP и серийные номера не собираются.
+iOS 通知中心||iOS notification center||iOS bildirim merkezi||Центр уведомлений iOS
+Liquid Glass 通知卡片、居中日期与时钟，隐藏设置按钮和展开箭头||Liquid Glass cards, centered date and clock, with the settings button and expand arrows hidden||Liquid Glass kartlar, ortalanmış tarih ve saat; ayar düğmesi ve açma okları gizli||Карточки Liquid Glass, дата и часы по центру, скрытые кнопка настроек и стрелки раскрытия
+圆形全部清除||Round clear all||Yuvarlak tümünü temizle||Круглая кнопка «Очистить всё»
+把通知栏的“全部清除”按钮变成 iOS 圆形按钮||Turns the shade clear-all button into an iOS round button||Bildirim tepsisindeki tümünü temizle düğmesini iOS yuvarlak düğmesi yapar||Делает кнопку «Очистить всё» в шторке круглой, как в iOS
+锁屏通知上移||Raise lock screen notifications||Kilit ekranı bildirimlerini yukarı al||Поднять уведомления экрана блокировки
+调整锁屏与息屏通知的底部边距，避免被时钟和快捷操作遮挡||Adjusts the bottom margin of lock screen and AOD notifications so the clock and shortcuts do not cover them||Kilit ekranı ve AOD bildirimlerinin alt boşluğunu ayarlar; saat ve kısayollar üstlerini kapatmaz||Меняет нижний отступ уведомлений экрана блокировки и AOD, чтобы часы и ярлыки их не перекрывали
+通知底部边距||Notification bottom margin||Bildirim alt boşluğu||Нижний отступ уведомлений

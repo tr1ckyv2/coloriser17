@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Coloriser 17</string>
+    <string name="hero_kicker">COLORISER 17</string>
+    <string name="hero_title">iOS 外观</string>
+    <string name="hero_subtitle">为 ColorOS 17 系统界面带来 iOS 外观</string>
+
+    <string name="master_title">iOS 外观</string>
+    <string name="master_subtitle">总开关。关闭后所有功能都会暂停。</string>
+
+    <string name="language_title">语言</string>
+    <string name="language_subtitle">应用语言。不支持的系统语言使用英语。</string>
+    <string name="language_system">跟随系统</string>
+    <string name="language_en">English (US)</string>
+    <string name="language_zh">简体中文</string>
+    <string name="language_ru">Русский</string>
+    <string name="language_tr">Türkçe</string>
+
+    <string name="section_statusbar">状态栏</string>
+    <string name="section_control_center">控制中心</string>
+    <string name="section_notifications">通知</string>
+    <string name="section_lock">锁屏</string>
+    <string name="section_navigation">导航</string>
+
+    <string name="f_clock_title">iOS 时钟样式</string>
+    <string name="f_clock_subtitle">以 iOS 方式显示 24 小时制时间：09:41 → 9:41。时钟字体也会加粗。</string>
+    <string name="f_battery_title">iOS 电池图标</string>
+    <string name="f_battery_subtitle">绘制圆角 iOS 电池。充电时为绿色，低电量模式时为黄色。</string>
+    <string name="f_signal_title">iOS 信号和 Wi-Fi 图标</string>
+    <string name="f_signal_subtitle">像 iOS 27 一样绘制信号格和 Wi-Fi 图标。隐藏振动、SIM 和其他额外图标。</string>
+    <string name="f_carrier_title">隐藏运营商名称</string>
+    <string name="f_carrier_subtitle">移除锁屏和控制中心中的运营商文字。</string>
+    <string name="f_netspeed_title">隐藏网速</string>
+    <string name="f_netspeed_subtitle">移除状态栏中的实时网速显示。</string>
+    <string name="f_notif_icons_title">隐藏通知图标</string>
+    <string name="f_notif_icons_subtitle">状态栏只保留时钟和系统图标。</string>
+
+    <string name="f_cc_radius_title">圆角磁贴和滑块</string>
+    <string name="f_cc_radius_subtitle">为控制中心磁贴、2x1 卡片和亮度、音量滑块加上 28dp 圆角。关闭后磁贴、卡片和滑块圆角会立即恢复。</string>
+    <string name="f_cc_blue_title">iOS 蓝色强调</string>
+    <string name="f_cc_blue_subtitle">用 iOS 系统蓝 (#0A84FF) 绘制开启的磁贴。</string>
+    <string name="f_cc_blur_title">毛玻璃模糊</string>
+    <string name="f_cc_blur_subtitle">增强通知栏和控制中心背景的模糊效果。</string>
+    <string name="f_cc_glass_title">深色毛玻璃（实验性）</string>
+    <string name="f_cc_glass_subtitle">默认关闭。为控制中心背景添加半透明深色调。</string>
+
+    <string name="f_notification_center_title">iOS 27 通知中心</string>
+    <string name="f_notification_center_subtitle">让通知卡片像 Liquid Glass 一样通透圆润。让时钟、日期和通知文字更接近 iOS 布局，并隐藏设置按钮和展开箭头。</string>
+    <string name="f_clear_all_title">圆形全部清除</string>
+    <string name="f_clear_all_subtitle">把通知栏中的全部清除按钮变成圆形。</string>
+
+    <string name="f_lock_clock_title">iOS 锁屏时钟</string>
+    <string name="f_lock_clock_subtitle">为锁屏时钟使用粗体、紧凑的 iOS 风格字体。</string>
+
+    <string name="f_home_indicator_title">iOS 主屏幕指示条</string>
+    <string name="f_home_indicator_subtitle">把底部手势条加宽并居中，像 iPhone 主屏幕指示条一样。</string>
+
+    <string name="apply_note">更改通常立即生效。关闭设置后，圆角、模糊、玻璃色调、隐藏的视图和全部清除按钮会立即恢复原样。</string>
+    <string name="footer">Coloriser 17 v0.1.0\n版本说明和源码：github.com/tr1ckyv2/coloriser17\nAGPL-3.0 许可</string>
+
+    <string name="f_style_title">iOS 27 内置图标</string>
+    <string name="f_style_subtitle">把 Wi-Fi、信号、电池和状态图标替换为 Coloriser 17 的 iOS 27 图标。</string>
+    <string name="f_ios_hide_title">隐藏小号网络文字</string>
+    <string name="f_ios_hide_subtitle">隐藏信号条旁的小号 4G/5G 文字。</string>
+    <string name="f_large_title">大号 4G/5G 标签</string>
+    <string name="f_large_subtitle">使用移动数据时以苹果风格大字显示网络类型。</string>
+    <string name="f_arrows_title">隐藏数据箭头</string>
+    <string name="f_arrows_subtitle">隐藏信号图标旁的上下行箭头。</string>
+    <string name="f_vpn_title">VPN 图标合并到 Wi-Fi</string>
+    <string name="f_vpn_subtitle">在 Wi-Fi 图标角落显示小号 VPN 标记。</string>
+    <string name="f_inside_title">电池内充电闪电</string>
+    <string name="f_inside_subtitle">把充电闪电画在 iOS 电池图标内部。</string>
+    <string name="f_ios_nav_title">沉浸式手势条</string>
+    <string name="f_ios_nav_subtitle">允许 Coloriser 17 调整手势条长度和导航栏占位。</string>
+
+    <string name="section_battery">电池与充电</string>
+    <string name="section_clock_icons">时钟旁图标</string>
+    <string name="section_layout">大小与位置</string>
+    <string name="section_clock_slots">时钟旁的图标</string>
+    <string name="f_apple_rat_title">4G / 5G 苹果字体</string>
+    <string name="f_apple_rat_subtitle">大号网络制式使用苹果网络字体。</string>
+    <string name="f_rat_weight_title">自定义 4G / 5G 字重</string>
+    <string name="f_rat_weight_subtitle">关闭时使用 SF Pro 常规体（400）。</string>
+    <string name="f_apple_bat_title">电池苹果字体</string>
+    <string name="f_apple_bat_subtitle">电量百分比使用苹果电池字体。</string>
+    <string name="f_bat_weight_title">自定义电量字重</string>
+    <string name="f_bat_weight_subtitle">关闭时使用 SF Pro 常规体（400）。</string>
+    <string name="f_auto_loc_title">定位自动补位</string>
+    <string name="f_auto_loc_subtitle">时钟旁有空位时显示定位图标。</string>
+    <string name="f_focus_title">专注模式联动</string>
+    <string name="f_focus_subtitle">跟随就寝、驾驶和游戏模式。</string>
+    <string name="f_glyphs_title">iOS 风格图标</string>
+    <string name="f_glyphs_subtitle">时钟旁的状态图标使用 iOS 风格。</string>
+    <string name="f_animate_title">图标切换动画</string>
+    <string name="f_animate_subtitle">时钟后的图标切换时淡入淡出。</string>
+    <string name="f_capsules_title">彩色时钟胶囊</string>
+    <string name="f_capsules_subtitle">录屏红色，通话绿色，导航蓝色。</string>
+    <string name="f_hide_apps_title">隐藏左侧应用通知图标</string>
+    <string name="f_hide_apps_subtitle">下拉仍可查看通知。</string>
+    <string name="f_notif_size_title">通知图标跟随时钟大小</string>
+    <string name="f_notif_size_subtitle">保留应用图标的原有图案和颜色。</string>
+    <string name="t_size">时钟大小</string>
+    <string name="t_weight">时钟字重</string>
+    <string name="t_top">时钟上边距</string>
+    <string name="t_bottom">时钟下边距</string>
+    <string name="t_left">时钟左边距</string>
+    <string name="t_right">时钟右边距</string>
+    <string name="t_all">整体图标大小</string>
+    <string name="t_signal">信号大小</string>
+    <string name="t_rat">4G / 5G 大小</string>
+    <string name="t_wifi">Wi-Fi 大小</string>
+    <string name="t_battery">电池大小</string>
+    <string name="t_sig_wifi">信号与 Wi-Fi 间距</string>
+    <string name="t_wifi_bat">Wi-Fi 与电池间距</string>
+    <string name="t_sig_rat">信号与大号制式间距</string>
+    <string name="t_rat_bat">大号制式与电池间距</string>
+    <string name="t_icon_top">图标上边距</string>
+    <string name="t_icon_bottom">图标下边距</string>
+    <string name="t_icon_left">图标左边距</string>
+    <string name="t_icon_right">图标右边距</string>
+    <string name="t_rat_weight">4G / 5G 字重</string>
+    <string name="t_bat_weight">电量字重</string>
+    <string name="t_notif_percent">通知图标比例</string>
+    <string name="t_handle_len">横条长度</string>
+    <string name="t_handle_bottom">距屏幕底部</string>
+    <string name="slot_zen">勿扰月亮</string>
+    <string name="slot_silent">静音</string>
+    <string name="slot_vibrate">振动</string>
+    <string name="slot_alarm">闹钟</string>
+    <string name="slot_headset">耳机</string>
+    <string name="slot_nfc">NFC</string>
+    <string name="slot_bluetooth">蓝牙</string>
+    <string name="row_custom_title">空闲时显示</string>
+    <string name="row_custom_sub">时钟旁没有状态时显示的图标。</string>
+    <string name="row_reset_nav_title">恢复手势条默认</string>
+    <string name="row_reset_nav_sub">恢复默认长度和底部间距。</string>
+    <string name="sym_none">关闭</string>
+    <string name="sym_heart">爱心</string>
+    <string name="sym_star">星星</string>
+    <string name="sym_person">个人</string>
+    <string name="sym_work">工作</string>
+    <string name="sym_bed">睡眠</string>
+    <string name="sym_car">驾驶</string>
+    <string name="sym_game">游戏</string>
+    <string name="sym_plane">飞机</string>
+
+</resources>

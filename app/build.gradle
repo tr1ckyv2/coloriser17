@@ -1,0 +1,64 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.plugin.compose'
+}
+
+android {
+    namespace 'dev.coloriser17'
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 2
+        }
+    }
+    buildToolsVersion '37.0.0'
+
+    defaultConfig {
+        applicationId 'dev.coloriser17'
+        minSdk 31
+        targetSdk 37
+        versionCode 1
+        versionName '0.1.0'
+        buildConfigField 'String', 'PRESET_ENDPOINT', '"https://www.tr1ckyv2.top/ios-status/v1/presets"'
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_21
+        targetCompatibility JavaVersion.VERSION_21
+    }
+
+    buildTypes {
+        release {
+            // Xposed and ColorOS entry points are resolved by name at runtime.
+            minifyEnabled false
+            shrinkResources false
+        }
+    }
+
+    buildFeatures {
+        buildConfig true
+        compose true
+    }
+
+    lint {
+        abortOnError false
+    }
+}
+
+tasks.withType(org.gradle.api.tasks.compile.JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+dependencies {
+    // Modern Xposed API 101 (Apache-2.0). Compile only: the framework provides it at runtime.
+    compileOnly files('libs/api-101.0.0.jar')
+
+    implementation 'androidx.activity:activity-compose:1.13.0'
+    implementation 'androidx.compose.foundation:foundation:1.13.0'
+    implementation 'top.yukonga.miuix.kmp:miuix-nav:0.9.5-rc06'
+    implementation 'io.github.kyant0:backdrop:2.0.2'
+    implementation 'io.github.kyant0:shapes:1.2.1'
+    implementation 'io.noties.markwon:core:4.6.2'
+    implementation 'io.noties.markwon:ext-strikethrough:4.6.2'
+
+    testImplementation 'junit:junit:4.13.2'
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#000000</color>
+    <color name="card">#1C1C1E</color>
+    <color name="text_primary">#F5F5F7</color>
+    <color name="text_secondary">#98989F</color>
+    <color name="section">#8D8D93</color>
+    <color name="divider">#2C2C2E</color>
+    <color name="switch_track_off">#39393D</color>
+    <color name="icon_badge_bg">#2C2C2E</color>
+</resources>

@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Coloriser 17</string>
+    <string name="hero_kicker">COLORISER 17</string>
+    <string name="hero_title">iOS Görünümü</string>
+    <string name="hero_subtitle">ColorOS 17 sistem arayüzü için iOS görünümü</string>
+
+    <string name="master_title">iOS Görünümü</string>
+    <string name="master_subtitle">Ana anahtar. Kapatınca tüm özellikler duraklar.</string>
+
+    <string name="language_title">Dil</string>
+    <string name="language_subtitle">Uygulama dili. Desteklenmeyen sistem dili İngilizce olur.</string>
+    <string name="language_system">Sistem varsayılanı</string>
+    <string name="language_en">English (US)</string>
+    <string name="language_zh">简体中文</string>
+    <string name="language_ru">Русский</string>
+    <string name="language_tr">Türkçe</string>
+
+    <string name="section_statusbar">DURUM ÇUBUĞU</string>
+    <string name="section_control_center">KONTROL MERKEZİ</string>
+    <string name="section_notifications">BİLDİRİMLER</string>
+    <string name="section_lock">KİLİT EKRANI</string>
+    <string name="section_navigation">GEZİNME</string>
+
+    <string name="f_clock_title">iOS saat biçimi</string>
+    <string name="f_clock_subtitle">24 saatlik saati iOS gibi gösterir: 09:41 → 9:41. Saat yazı tipi de kalınlaşır.</string>
+    <string name="f_battery_title">iOS pil simgesi</string>
+    <string name="f_battery_subtitle">Pil simgesini yuvarlak çerçeveli iOS pili yapar. Şarjda yeşil, düşük güçte sarı olur.</string>
+    <string name="f_signal_title">iOS sinyal ve Wi-Fi simgeleri</string>
+    <string name="f_signal_subtitle">Sinyal çubuklarını ve Wi-Fi simgesini iOS 27 gibi çizer. Titreşim, SIM ve diğer ek simgeleri gizler.</string>
+    <string name="f_carrier_title">Taşıyıcı adını gizle</string>
+    <string name="f_carrier_subtitle">Kilit ekranı ve kontrol merkezindeki operatör yazısını kaldırır.</string>
+    <string name="f_netspeed_title">Ağ hızını gizle</string>
+    <string name="f_netspeed_subtitle">Durum çubuğundaki anlık hız göstergesini kaldırır.</string>
+    <string name="f_notif_icons_title">Bildirim simgelerini gizle</string>
+    <string name="f_notif_icons_subtitle">Durum çubuğundaki bildirim simgelerini gizler.</string>
+
+    <string name="f_cc_radius_title">Yuvarlak döşeme ve kaydırıcılar</string>
+    <string name="f_cc_radius_subtitle">Kontrol merkezi döşemelerine, 2x1 kartlara ve parlaklık, ses kaydırıcılarına 28dp yuvarlak köşe verir. Kapatınca döşeme, kart ve kaydırıcı köşeleri hemen eski hâline döner.</string>
+    <string name="f_cc_blue_title">iOS mavi vurgu</string>
+    <string name="f_cc_blue_subtitle">Etkin döşemeleri iOS sistem mavisi (#0A84FF) ile boyar.</string>
+    <string name="f_cc_blur_title">Buzlu cam bulanıklığı</string>
+    <string name="f_cc_blur_subtitle">Bildirim gölgesi ve kontrol merkezi arka planının bulanıklığını artırır.</string>
+    <string name="f_cc_glass_title">Koyu buzlu cam (deneysel)</string>
+    <string name="f_cc_glass_subtitle">Varsayılan olarak kapalıdır. Kontrol merkezi arka planına yarı saydam koyu bir ton ekler.</string>
+
+    <string name="f_notification_center_title">iOS 27 bildirim merkezi</string>
+    <string name="f_notification_center_subtitle">Bildirim kartlarını Liquid Glass gibi saydam ve yuvarlak yapar. Saat, tarih ve bildirim yazılarını iOS düzenine yaklaştırır; ayar ve açma oklarını gizler.</string>
+    <string name="f_clear_all_title">Yuvarlak tümünü temizle</string>
+    <string name="f_clear_all_subtitle">Bildirim tepsisindeki tümünü temizle düğmesini daire yapar.</string>
+
+    <string name="f_lock_clock_title">iOS kilit saati</string>
+    <string name="f_lock_clock_subtitle">Kilit ekranı saatini kalın ve sıkı aralıklı iOS yazı tipiyle gösterir.</string>
+
+    <string name="f_home_indicator_title">iOS ana çubuk</string>
+    <string name="f_home_indicator_subtitle">Alttaki hareket çubuğunu genişletir ve ortalar: iPhone ana çubuğu.</string>
+
+    <string name="apply_note">Değişiklikler çoğu zaman anında uygulanır. Köşe yarıçapı, bulanıklık, cam tonu, gizlenen görünümler ve tümünü temizle düğmesi ayar kapanınca hemen eski hâline döner.</string>
+    <string name="footer">Coloriser 17 v0.1.0\nSürüm notları ve kaynak: github.com/tr1ckyv2/coloriser17\nAGPL-3.0 lisansı</string>
+
+    <string name="f_style_title">iOS 27 yerleşik simgeler</string>
+    <string name="f_style_subtitle">Wi-Fi, sinyal, pil ve durum simgelerini Coloriser 17\'ın iOS 27 çizimleriyle değiştirir.</string>
+    <string name="f_ios_hide_title">Küçük ağ yazısını gizle</string>
+    <string name="f_ios_hide_subtitle">Sinyal çubuklarının yanındaki küçük 4G/5G yazısını gizler.</string>
+    <string name="f_large_title">Büyük 4G/5G etiketi</string>
+    <string name="f_large_subtitle">Mobil veride ağ türünü büyük Apple yazısıyla çizer.</string>
+    <string name="f_arrows_title">Veri oklarını gizle</string>
+    <string name="f_arrows_subtitle">Sinyal simgesinin yanındaki yükleme ve indirme oklarını gizler.</string>
+    <string name="f_vpn_title">VPN simgesini Wi-Fi\'ye birleştir</string>
+    <string name="f_vpn_subtitle">Wi-Fi simgesinin köşesinde küçük bir VPN işareti gösterir.</string>
+    <string name="f_inside_title">Şarj şimşeği pilin içinde</string>
+    <string name="f_inside_subtitle">Şarj şimşeğini iOS pil simgesinin içine çizer.</string>
+    <string name="f_ios_nav_title">Tam ekran hareket çubuğu</string>
+    <string name="f_ios_nav_subtitle">Coloriser 17\'ın hareket çubuğu boyutunu ve gezinme boşluklarını ayarlamasını açar.</string>
+
+    <string name="section_battery">Pil ve şarj</string>
+    <string name="section_clock_icons">Saat yanı simgeleri</string>
+    <string name="section_layout">Boyut ve konum</string>
+    <string name="section_clock_slots">Saatin yanındaki simgeler</string>
+    <string name="f_apple_rat_title">4G / 5G Apple yazısı</string>
+    <string name="f_apple_rat_subtitle">Büyük ağ etiketi için Apple ağ yazısını kullanır.</string>
+    <string name="f_rat_weight_title">Özel 4G / 5G kalınlığı</string>
+    <string name="f_rat_weight_subtitle">Kapalıyken SF Pro normal (400) kullanılır.</string>
+    <string name="f_apple_bat_title">Pil Apple yazısı</string>
+    <string name="f_apple_bat_subtitle">Pil yüzdesi için Apple pil yazısını kullanır.</string>
+    <string name="f_bat_weight_title">Özel pil kalınlığı</string>
+    <string name="f_bat_weight_subtitle">Kapalıyken SF Pro normal (400) kullanılır.</string>
+    <string name="f_auto_loc_title">Otomatik konum simgesi</string>
+    <string name="f_auto_loc_subtitle">Yer boşsa saatin yanında konumu gösterir.</string>
+    <string name="f_focus_title">Odak modu eşlemesi</string>
+    <string name="f_focus_subtitle">Uyku, Sürüş ve Oyun modlarını izler.</string>
+    <string name="f_glyphs_title">iOS tarzı simgeler</string>
+    <string name="f_glyphs_subtitle">Saat yanı durum simgeleri için iOS çizimlerini kullanır.</string>
+    <string name="f_animate_title">Simge geçişi</string>
+    <string name="f_animate_subtitle">Saat yanı simgeler değişince yumuşak geçiş yapar.</string>
+    <string name="f_capsules_title">Renkli saat kapsülleri</string>
+    <string name="f_capsules_subtitle">Kayıtta kırmızı, aramada yeşil, gezinmede mavi.</string>
+    <string name="f_hide_apps_title">Soldaki uygulama simgelerini gizle</string>
+    <string name="f_hide_apps_subtitle">Bildirimler panelde görünmeye devam eder.</string>
+    <string name="f_notif_size_title">Bildirimleri saate göre ölçekle</string>
+    <string name="f_notif_size_subtitle">Uygulama simgelerinin resmi ve rengi korunur.</string>
+    <string name="t_size">Saat boyutu</string>
+    <string name="t_weight">Saat kalınlığı</string>
+    <string name="t_top">Saat üst boşluğu</string>
+    <string name="t_bottom">Saat alt boşluğu</string>
+    <string name="t_left">Saat sol boşluğu</string>
+    <string name="t_right">Saat sağ boşluğu</string>
+    <string name="t_all">Genel simge boyutu</string>
+    <string name="t_signal">Sinyal boyutu</string>
+    <string name="t_rat">4G / 5G boyutu</string>
+    <string name="t_wifi">Wi-Fi boyutu</string>
+    <string name="t_battery">Pil boyutu</string>
+    <string name="t_sig_wifi">Sinyal ile Wi-Fi arası</string>
+    <string name="t_wifi_bat">Wi-Fi ile pil arası</string>
+    <string name="t_sig_rat">Sinyal ile büyük yazı arası</string>
+    <string name="t_rat_bat">Büyük yazı ile pil arası</string>
+    <string name="t_icon_top">Simgeler üst boşluğu</string>
+    <string name="t_icon_bottom">Simgeler alt boşluğu</string>
+    <string name="t_icon_left">Simgeler sol boşluğu</string>
+    <string name="t_icon_right">Simgeler sağ boşluğu</string>
+    <string name="t_rat_weight">4G / 5G kalınlığı</string>
+    <string name="t_bat_weight">Pil yazısı kalınlığı</string>
+    <string name="t_notif_percent">Bildirim simgesi oranı</string>
+    <string name="t_handle_len">Hareket çubuğu uzunluğu</string>
+    <string name="t_handle_bottom">Ekran altına uzaklık</string>
+    <string name="slot_zen">Rahatsız etmeyin ayı</string>
+    <string name="slot_silent">Sessiz</string>
+    <string name="slot_vibrate">Titreşim</string>
+    <string name="slot_alarm">Alarm</string>
+    <string name="slot_headset">Kulaklık</string>
+    <string name="slot_nfc">NFC</string>
+    <string name="slot_bluetooth">Bluetooth</string>
+    <string name="row_custom_title">Boşta simgesi</string>
+    <string name="row_custom_sub">Saat yanında etkin durum yokken gösterilen simge.</string>
+    <string name="row_reset_nav_title">Hareket çubuğunu sıfırla</string>
+    <string name="row_reset_nav_sub">Uzunluk ve alt boşluğu varsayılana döndürür.</string>
+    <string name="sym_none">Kapalı</string>
+    <string name="sym_heart">Kalp</string>
+    <string name="sym_star">Yıldız</string>
+    <string name="sym_person">Kişi</string>
+    <string name="sym_work">İş</string>
+    <string name="sym_bed">Uyku</string>
+    <string name="sym_car">Sürüş</string>
+    <string name="sym_game">Oyun</string>
+    <string name="sym_plane">Uçak</string>
+
+</resources>

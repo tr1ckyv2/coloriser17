@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Coloriser 17</string>
+    <string name="hero_kicker">COLORISER 17</string>
+    <string name="hero_title">Стиль iOS</string>
+    <string name="hero_subtitle">Стиль iOS для системного интерфейса ColorOS 17</string>
+
+    <string name="master_title">Стиль iOS</string>
+    <string name="master_subtitle">Главный переключатель. При выключении все функции приостанавливаются.</string>
+
+    <string name="language_title">Язык</string>
+    <string name="language_subtitle">Язык приложения. Другие системные языки используют английский.</string>
+    <string name="language_system">Системный язык</string>
+    <string name="language_en">English (US)</string>
+    <string name="language_zh">简体中文</string>
+    <string name="language_ru">Русский</string>
+    <string name="language_tr">Türkçe</string>
+
+    <string name="section_statusbar">СТРОКА СОСТОЯНИЯ</string>
+    <string name="section_control_center">ЦЕНТР УПРАВЛЕНИЯ</string>
+    <string name="section_notifications">УВЕДОМЛЕНИЯ</string>
+    <string name="section_lock">ЭКРАН БЛОКИРОВКИ</string>
+    <string name="section_navigation">НАВИГАЦИЯ</string>
+
+    <string name="f_clock_title">Стиль часов iOS</string>
+    <string name="f_clock_subtitle">Показывает 24-часовое время как в iOS: 09:41 → 9:41. Шрифт часов также становится жирнее.</string>
+    <string name="f_battery_title">Значок батареи iOS</string>
+    <string name="f_battery_subtitle">Рисует скруглённую батарею iOS. Зелёная при зарядке, жёлтая в режиме энергосбережения.</string>
+    <string name="f_signal_title">Значки сигнала и Wi-Fi iOS</string>
+    <string name="f_signal_subtitle">Рисует полоски сигнала и значок Wi-Fi как в iOS 27. Скрывает вибрацию, SIM и другие лишние значки.</string>
+    <string name="f_carrier_title">Скрыть имя оператора</string>
+    <string name="f_carrier_subtitle">Убирает название оператора с экрана блокировки и из центра управления.</string>
+    <string name="f_netspeed_title">Скрыть скорость сети</string>
+    <string name="f_netspeed_subtitle">Убирает текущую скорость сети из строки состояния.</string>
+    <string name="f_notif_icons_title">Скрыть значки уведомлений</string>
+    <string name="f_notif_icons_subtitle">Оставляет в строке состояния только часы и системные значки.</string>
+
+    <string name="f_cc_radius_title">Скруглённые плитки и ползунки</string>
+    <string name="f_cc_radius_subtitle">Даёт плиткам центра управления, карточкам 2x1 и ползункам яркости и звука скругление 28dp. После выключения углы плиток, карточек и ползунков сразу возвращаются.</string>
+    <string name="f_cc_blue_title">Синий акцент iOS</string>
+    <string name="f_cc_blue_subtitle">Красит активные плитки в системный синий iOS (#0A84FF).</string>
+    <string name="f_cc_blur_title">Матовое стекло</string>
+    <string name="f_cc_blur_subtitle">Усиливает размытие фона шторки уведомлений и центра управления.</string>
+    <string name="f_cc_glass_title">Тёмное матовое стекло (экспериментально)</string>
+    <string name="f_cc_glass_subtitle">По умолчанию выключено. Добавляет полупрозрачный тёмный оттенок фону центра управления.</string>
+
+    <string name="f_notification_center_title">Центр уведомлений iOS 27</string>
+    <string name="f_notification_center_subtitle">Делает карточки уведомлений прозрачными и округлыми, как Liquid Glass. Приближает часы, дату и текст уведомлений к раскладке iOS; скрывает кнопку настроек и стрелки раскрытия.</string>
+    <string name="f_clear_all_title">Круглая кнопка очистки</string>
+    <string name="f_clear_all_subtitle">Делает кнопку «Очистить всё» в шторке уведомлений круглой.</string>
+
+    <string name="f_lock_clock_title">Часы на экране блокировки iOS</string>
+    <string name="f_lock_clock_subtitle">Показывает часы на экране блокировки жирным плотным шрифтом в стиле iOS.</string>
+
+    <string name="f_home_indicator_title">Индикатор «Домой» iOS</string>
+    <string name="f_home_indicator_subtitle">Расширяет и центрирует нижнюю полосу жестов, как индикатор «Домой» на iPhone.</string>
+
+    <string name="apply_note">Изменения обычно применяются сразу. Скругление, размытие, оттенок стекла, скрытые элементы и кнопка «Очистить всё» возвращаются к исходному виду сразу после выключения настройки.</string>
+    <string name="footer">Coloriser 17 v0.1.0\nЗаметки о выпуске и исходный код: github.com/tr1ckyv2/coloriser17\nЛицензия AGPL-3.0</string>
+
+    <string name="f_style_title">Встроенные значки iOS 27</string>
+    <string name="f_style_subtitle">Заменяет значки Wi-Fi, сигнала, батареи и статуса на ресурсы iOS 27 из Coloriser 17.</string>
+    <string name="f_ios_hide_title">Скрыть мелкий текст сети</string>
+    <string name="f_ios_hide_subtitle">Скрывает мелкий текст 4G/5G рядом с полосками сигнала.</string>
+    <string name="f_large_title">Крупная надпись 4G/5G</string>
+    <string name="f_large_subtitle">Показывает тип сети крупными буквами в стиле Apple при мобильных данных.</string>
+    <string name="f_arrows_title">Скрыть стрелки передачи данных</string>
+    <string name="f_arrows_subtitle">Скрывает стрелки загрузки и отдачи рядом со значком сигнала.</string>
+    <string name="f_vpn_title">Объединить значок VPN с Wi-Fi</string>
+    <string name="f_vpn_subtitle">Показывает маленькую метку VPN в углу значка Wi-Fi.</string>
+    <string name="f_inside_title">Молния зарядки внутри батареи</string>
+    <string name="f_inside_subtitle">Рисует молнию зарядки внутри значка батареи iOS.</string>
+    <string name="f_ios_nav_title">Погружаемая полоса жестов</string>
+    <string name="f_ios_nav_subtitle">Позволяет Coloriser 17 менять размер полосы жестов и отступы навигации.</string>
+
+    <string name="section_battery">Батарея и зарядка</string>
+    <string name="section_clock_icons">Значки рядом с часами</string>
+    <string name="section_layout">Размер и положение</string>
+    <string name="section_clock_slots">Значки рядом с часами</string>
+    <string name="f_apple_rat_title">Шрифт Apple для 4G / 5G</string>
+    <string name="f_apple_rat_subtitle">Крупная надпись сети использует шрифт Apple.</string>
+    <string name="f_rat_weight_title">Своя толщина 4G / 5G</string>
+    <string name="f_rat_weight_subtitle">Выключено — SF Pro обычный (400).</string>
+    <string name="f_apple_bat_title">Шрифт Apple для батареи</string>
+    <string name="f_apple_bat_subtitle">Процент батареи использует шрифт Apple.</string>
+    <string name="f_bat_weight_title">Своя толщина батареи</string>
+    <string name="f_bat_weight_subtitle">Выключено — SF Pro обычный (400).</string>
+    <string name="f_auto_loc_title">Автозначок геолокации</string>
+    <string name="f_auto_loc_subtitle">Показывает геолокацию рядом с часами, если место свободно.</string>
+    <string name="f_focus_title">Связь с режимом фокуса</string>
+    <string name="f_focus_subtitle">Следует режимам «Сон», «Вождение» и «Игра».</string>
+    <string name="f_glyphs_title">Значки в стиле iOS</string>
+    <string name="f_glyphs_subtitle">Значки состояния рядом с часами в стиле iOS.</string>
+    <string name="f_animate_title">Плавная смена значков</string>
+    <string name="f_animate_subtitle">Плавно меняет значки рядом с часами.</string>
+    <string name="f_capsules_title">Цветные капсулы часов</string>
+    <string name="f_capsules_subtitle">Красный — запись, зелёный — звонок, синий — навигация.</string>
+    <string name="f_hide_apps_title">Скрыть значки приложений слева</string>
+    <string name="f_hide_apps_subtitle">Уведомления остаются в шторке.</string>
+    <string name="f_notif_size_title">Масштаб уведомлений по часам</string>
+    <string name="f_notif_size_subtitle">Сохраняет рисунок и цвет значков приложений.</string>
+    <string name="t_size">Размер часов</string>
+    <string name="t_weight">Толщина часов</string>
+    <string name="t_top">Верхний отступ часов</string>
+    <string name="t_bottom">Нижний отступ часов</string>
+    <string name="t_left">Левый отступ часов</string>
+    <string name="t_right">Правый отступ часов</string>
+    <string name="t_all">Общий размер значков</string>
+    <string name="t_signal">Размер сигнала</string>
+    <string name="t_rat">Размер 4G / 5G</string>
+    <string name="t_wifi">Размер Wi-Fi</string>
+    <string name="t_battery">Размер батареи</string>
+    <string name="t_sig_wifi">Промежуток сигнал — Wi-Fi</string>
+    <string name="t_wifi_bat">Промежуток Wi-Fi — батарея</string>
+    <string name="t_sig_rat">Промежуток сигнал — крупная надпись</string>
+    <string name="t_rat_bat">Промежуток надпись — батарея</string>
+    <string name="t_icon_top">Верхний отступ значков</string>
+    <string name="t_icon_bottom">Нижний отступ значков</string>
+    <string name="t_icon_left">Левый отступ значков</string>
+    <string name="t_icon_right">Правый отступ значков</string>
+    <string name="t_rat_weight">Толщина 4G / 5G</string>
+    <string name="t_bat_weight">Толщина батареи</string>
+    <string name="t_notif_percent">Масштаб значка уведомлений</string>
+    <string name="t_handle_len">Длина полосы жестов</string>
+    <string name="t_handle_bottom">Отступ от нижнего края</string>
+    <string name="slot_zen">Луна «Не беспокоить»</string>
+    <string name="slot_silent">Без звука</string>
+    <string name="slot_vibrate">Вибрация</string>
+    <string name="slot_alarm">Будильник</string>
+    <string name="slot_headset">Наушники</string>
+    <string name="slot_nfc">NFC</string>
+    <string name="slot_bluetooth">Bluetooth</string>
+    <string name="row_custom_title">Значок в покое</string>
+    <string name="row_custom_sub">Значок, когда рядом с часами нет активного статуса.</string>
+    <string name="row_reset_nav_title">Сбросить полосу жестов</string>
+    <string name="row_reset_nav_sub">Возвращает длину и нижний отступ по умолчанию.</string>
+    <string name="sym_none">Выкл.</string>
+    <string name="sym_heart">Сердце</string>
+    <string name="sym_star">Звезда</string>
+    <string name="sym_person">Человек</string>
+    <string name="sym_work">Работа</string>
+    <string name="sym_bed">Сон</string>
+    <string name="sym_car">Вождение</string>
+    <string name="sym_game">Игра</string>
+    <string name="sym_plane">Самолёт</string>
+
+</resources>

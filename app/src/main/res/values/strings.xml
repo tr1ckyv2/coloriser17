@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Coloriser 17</string>
+    <string name="hero_kicker">COLORISER 17</string>
+    <string name="hero_title">iOS Look</string>
+    <string name="hero_subtitle">An iOS look for the ColorOS 17 system interface</string>
+
+    <string name="master_title">iOS Look</string>
+    <string name="master_subtitle">Main switch. Turning it off pauses every feature.</string>
+
+    <string name="language_title">Language</string>
+    <string name="language_subtitle">App language. Other system languages use English.</string>
+    <string name="language_system">System default</string>
+    <string name="language_en">English (US)</string>
+    <string name="language_zh">简体中文</string>
+    <string name="language_ru">Русский</string>
+    <string name="language_tr">Türkçe</string>
+
+    <string name="section_statusbar">STATUS BAR</string>
+    <string name="section_control_center">CONTROL CENTER</string>
+    <string name="section_notifications">NOTIFICATIONS</string>
+    <string name="section_lock">LOCK SCREEN</string>
+    <string name="section_navigation">NAVIGATION</string>
+
+    <string name="f_clock_title">iOS clock style</string>
+    <string name="f_clock_subtitle">Shows the 24-hour clock the iOS way: 09:41 → 9:41. Also gives the clock a heavier weight.</string>
+    <string name="f_battery_title">iOS battery icon</string>
+    <string name="f_battery_subtitle">Draws a rounded iOS battery. Green while charging, yellow in low power mode.</string>
+    <string name="f_signal_title">iOS signal and Wi-Fi icons</string>
+    <string name="f_signal_subtitle">Draws signal bars and the Wi-Fi icon like iOS 27. Hides vibrate, SIM and other extra icons.</string>
+    <string name="f_carrier_title">Hide carrier name</string>
+    <string name="f_carrier_subtitle">Removes the operator label from the lock screen and control center.</string>
+    <string name="f_netspeed_title">Hide network speed</string>
+    <string name="f_netspeed_subtitle">Removes the live speed readout from the status bar.</string>
+    <string name="f_notif_icons_title">Hide notification icons</string>
+    <string name="f_notif_icons_subtitle">Leaves only the clock and system icons in the status bar.</string>
+
+    <string name="f_cc_radius_title">Rounded tiles and sliders</string>
+    <string name="f_cc_radius_subtitle">Gives control center tiles, 2x1 cards and brightness, volume sliders a 28dp corner radius. Turning it off restores tile, card and slider corners immediately.</string>
+    <string name="f_cc_blue_title">iOS blue accent</string>
+    <string name="f_cc_blue_subtitle">Paints active tiles in iOS system blue (#0A84FF).</string>
+    <string name="f_cc_blur_title">Frosted glass blur</string>
+    <string name="f_cc_blur_subtitle">Increases the blur of the notification shade and control center backdrop.</string>
+    <string name="f_cc_glass_title">Dark frosted glass (experimental)</string>
+    <string name="f_cc_glass_subtitle">Off by default. Adds a translucent dark tone to the control center backdrop.</string>
+
+    <string name="f_notification_center_title">iOS 27 notification center</string>
+    <string name="f_notification_center_subtitle">Makes notification cards clear and round like Liquid Glass. Moves the clock, date and notification text closer to the iOS layout. Hides the settings button and expand arrows.</string>
+    <string name="f_clear_all_title">Round clear all</string>
+    <string name="f_clear_all_subtitle">Turns the clear all button in the notification shade into a circle.</string>
+
+    <string name="f_lock_clock_title">iOS lock clock</string>
+    <string name="f_lock_clock_subtitle">Shows the lock screen clock with a heavy, tight iOS-style typeface.</string>
+
+    <string name="f_home_indicator_title">iOS home indicator</string>
+    <string name="f_home_indicator_subtitle">Widens and centres the bottom gesture bar like the iPhone home indicator.</string>
+
+    <string name="apply_note">Changes usually apply live. Corner radius, blur, glass tint, hidden views and the clear-all button return to their original look as soon as the setting is turned off.</string>
+    <string name="footer">Coloriser 17 v0.1.0\nRelease notes and source: github.com/tr1ckyv2/coloriser17\nAGPL-3.0 license</string>
+
+    <string name="f_style_title">iOS 27 built-in icons</string>
+    <string name="f_style_subtitle">Replaces Wi-Fi, signal, battery and status glyphs with the iOS 27 assets from Coloriser 17.</string>
+    <string name="f_ios_hide_title">Hide small network text</string>
+    <string name="f_ios_hide_subtitle">Hides the small 4G/5G text beside the signal bars.</string>
+    <string name="f_large_title">Large 4G/5G label</string>
+    <string name="f_large_subtitle">Draws the network type in large Apple-style letters on mobile data.</string>
+    <string name="f_arrows_title">Hide data arrows</string>
+    <string name="f_arrows_subtitle">Hides the upload and download arrows beside the signal icon.</string>
+    <string name="f_vpn_title">Merge VPN icon into Wi-Fi</string>
+    <string name="f_vpn_subtitle">Shows a small VPN mark in the corner of the Wi-Fi icon.</string>
+    <string name="f_inside_title">Charge bolt inside battery</string>
+    <string name="f_inside_subtitle">Draws the charging bolt inside the iOS battery icon.</string>
+    <string name="f_ios_nav_title">Immersive gesture bar</string>
+    <string name="f_ios_nav_subtitle">Lets Coloriser 17 resize the gesture bar and the navigation insets.</string>
+
+    <string name="section_battery">Battery and charging</string>
+    <string name="section_clock_icons">Clock-side icons</string>
+    <string name="section_layout">Size and position</string>
+    <string name="section_clock_slots">Icons beside the clock</string>
+    <string name="f_apple_rat_title">4G / 5G Apple font</string>
+    <string name="f_apple_rat_subtitle">Uses the Apple network font for the large network label.</string>
+    <string name="f_rat_weight_title">Custom 4G / 5G weight</string>
+    <string name="f_rat_weight_subtitle">Off uses SF Pro regular (400).</string>
+    <string name="f_apple_bat_title">Battery Apple font</string>
+    <string name="f_apple_bat_subtitle">Uses the Apple battery font for the battery percentage.</string>
+    <string name="f_bat_weight_title">Custom battery weight</string>
+    <string name="f_bat_weight_subtitle">Off uses SF Pro regular (400).</string>
+    <string name="f_auto_loc_title">Auto location icon</string>
+    <string name="f_auto_loc_subtitle">Shows location beside the clock when the slot is free.</string>
+    <string name="f_focus_title">Focus mode sync</string>
+    <string name="f_focus_subtitle">Follows Bedtime, Driving and Game modes.</string>
+    <string name="f_glyphs_title">iOS style glyphs</string>
+    <string name="f_glyphs_subtitle">Uses iOS glyphs for clock-side status icons.</string>
+    <string name="f_animate_title">Icon crossfade</string>
+    <string name="f_animate_subtitle">Fades clock-side icons when they change.</string>
+    <string name="f_capsules_title">Colored clock capsules</string>
+    <string name="f_capsules_subtitle">Red for recording, green for calls, blue for navigation.</string>
+    <string name="f_hide_apps_title">Hide left app notification icons</string>
+    <string name="f_hide_apps_subtitle">Notifications stay visible in the shade.</string>
+    <string name="f_notif_size_title">Scale notifications with clock</string>
+    <string name="f_notif_size_subtitle">Keeps app icon art and colors.</string>
+    <string name="t_size">Clock size</string>
+    <string name="t_weight">Clock weight</string>
+    <string name="t_top">Clock top margin</string>
+    <string name="t_bottom">Clock bottom margin</string>
+    <string name="t_left">Clock left margin</string>
+    <string name="t_right">Clock right margin</string>
+    <string name="t_all">Overall icon size</string>
+    <string name="t_signal">Signal size</string>
+    <string name="t_rat">4G / 5G size</string>
+    <string name="t_wifi">Wi-Fi size</string>
+    <string name="t_battery">Battery size</string>
+    <string name="t_sig_wifi">Signal to Wi-Fi gap</string>
+    <string name="t_wifi_bat">Wi-Fi to battery gap</string>
+    <string name="t_sig_rat">Signal to large label gap</string>
+    <string name="t_rat_bat">Large label to battery gap</string>
+    <string name="t_icon_top">Icons top margin</string>
+    <string name="t_icon_bottom">Icons bottom margin</string>
+    <string name="t_icon_left">Icons left margin</string>
+    <string name="t_icon_right">Icons right margin</string>
+    <string name="t_rat_weight">4G / 5G weight</string>
+    <string name="t_bat_weight">Battery weight</string>
+    <string name="t_notif_percent">Notification icon scale</string>
+    <string name="t_handle_len">Gesture bar length</string>
+    <string name="t_handle_bottom">Gap from screen bottom</string>
+    <string name="slot_zen">Do Not Disturb moon</string>
+    <string name="slot_silent">Silent</string>
+    <string name="slot_vibrate">Vibrate</string>
+    <string name="slot_alarm">Alarm</string>
+    <string name="slot_headset">Headset</string>
+    <string name="slot_nfc">NFC</string>
+    <string name="slot_bluetooth">Bluetooth</string>
+    <string name="row_custom_title">Idle icon</string>
+    <string name="row_custom_sub">Icon shown when no clock-side status is active.</string>
+    <string name="row_reset_nav_title">Reset gesture bar</string>
+    <string name="row_reset_nav_sub">Returns length and bottom gap to defaults.</string>
+    <string name="sym_none">Off</string>
+    <string name="sym_heart">Heart</string>
+    <string name="sym_star">Star</string>
+    <string name="sym_person">Person</string>
+    <string name="sym_work">Work</string>
+    <string name="sym_bed">Sleep</string>
+    <string name="sym_car">Drive</string>
+    <string name="sym_game">Game</string>
+    <string name="sym_plane">Airplane</string>
+
+    <string name="title">iOS 27 Status Bar</string>
+    <string name="about_intro">Customizes the status bar and gesture navigation for ColorOS 17. Preview iOS-style layouts and adjust gesture bar length and bottom gap.</string>
+</resources>
