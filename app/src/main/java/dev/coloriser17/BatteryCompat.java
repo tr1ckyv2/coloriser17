@@ -32,7 +32,7 @@ import io.github.libxposed.api.XposedInterface;
  * to the iOS horizontal size and hides the native external percentage.
  */
 final class BatteryCompat {
-    private static final String TAG = "iOS27StatusBar";
+    private static final String TAG = "Coloriser17";
     private static final Map<View, Integer> HIDDEN_PERCENT_POSTED =
             Collections.synchronizedMap(new WeakHashMap<>());
 

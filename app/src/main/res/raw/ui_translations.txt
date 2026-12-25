@@ -239,11 +239,15 @@ LSPosed 模块||LSPosed module||LSPosed modülü||Модуль LSPosed
 作者||Author||Geliştirici||Автор
 打开 GitHub 项目||Open GitHub project||GitHub projesini aç||Открыть проект GitHub
 项目地址||Project URL||Proje adresi||Адрес проекта
+打开 Telegram 频道||Open Telegram channel||Telegram kanalını aç||Открыть канал Telegram
 检测更新||Check for updates||Güncellemeleri denetle||Проверить обновления
 界面配色||Interface colors||Arayüz renkleri||Цвета интерфейса
 蓝白||Blue and white||Mavi beyaz||Сине-белая
 黑白||Black and white||Siyah beyaz||Чёрно-белая
 运行环境||Environment||Ortam||Среда
+应用信息||App||Uygulama||Приложение
+隐藏启动器图标||Hide launcher icon||Başlatıcı simgesini gizle||Скрыть значок в лаунчере
+隐藏后仍可从 LSPosed 管理器打开模块设置||You can still open module settings from the LSPosed manager.||Gizledikten sonra modül ayarlarını LSPosed yöneticisinden açabilirsiniz.||После скрытия настройки модуля можно открыть из менеджера LSPosed.
 当前机型||Device||Cihaz||Устройство
 系统版本||System version||Sistem sürümü||Версия системы
 框架版本||Framework version||Çerçeve sürümü||Версия фреймворка

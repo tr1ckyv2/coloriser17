@@ -19,6 +19,7 @@ import androidx.compose.ui.graphics.*
 import androidx.compose.ui.semantics.*
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.*
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.viewinterop.AndroidView
 import com.kyant.backdrop.catalog.components.*
 import android.content.ClipData
@@ -37,12 +38,8 @@ internal fun LazyListScope.aboutItems(panel: Panel) {
         GlassCard {
             Column(Modifier.padding(21.dp),horizontalAlignment = Alignment.CenterHorizontally,
                 verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                val monochrome = colors.monochrome
-                AndroidView({ ImageView(it).apply { setImageResource(R.mipmap.launcher) } },Modifier.size(70.dp)) {
-                    if (monochrome) it.colorFilter = android.graphics.ColorMatrixColorFilter(
-                        android.graphics.ColorMatrix().apply { setSaturation(0f) })
-                    else it.clearColorFilter()
-                }
+                Image(painterResource(R.drawable.ic_logo), "Coloriser 17",
+                    Modifier.size(70.dp))
                 Label(panel.getString(R.string.title),22,bold = true)
                 Label("v${BuildConfig.VERSION_NAME}   ·   LSPosed 模块",14,colors.accent,true)
                 Label(panel.getString(R.string.about_intro),14,colors.sub,center = true)
@@ -57,6 +54,16 @@ internal fun LazyListScope.aboutItems(panel: Panel) {
                     horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     Label("项目地址",14,colors.sub)
                     androidx.compose.foundation.text.BasicText(Releases.PROJECT_URL.removePrefix("https://"),
+                        Modifier.weight(1f), style = androidx.compose.ui.text.TextStyle(
+                            colors.accent,13.sp,textAlign = TextAlign.End))
+                    Symbol(Art.Next,colors.accent,16.dp)
+                }
+                Row(Modifier.fillMaxWidth().clickable(role = Role.Button, onClickLabel = "打开 Telegram 频道") {
+                    panel.openWebLink(Releases.TELEGRAM_URL)
+                }.heightIn(min = 48.dp), verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    Label("Telegram",14,colors.sub)
+                    androidx.compose.foundation.text.BasicText(Releases.TELEGRAM_URL.removePrefix("https://"),
                         Modifier.weight(1f), style = androidx.compose.ui.text.TextStyle(
                             colors.accent,13.sp,textAlign = TextAlign.End))
                     Symbol(Art.Next,colors.accent,16.dp)
@@ -86,6 +93,16 @@ internal fun LazyListScope.aboutItems(panel: Panel) {
                         Label(title, 15, text, selected, center = true)
                     }
                 }
+            }
+        }
+    }
+    item { Section("应用信息") }
+    item {
+        GlassCard {
+            var hidden by remember { mutableStateOf(panel.launcherHidden()) }
+            Setting("隐藏启动器图标", "隐藏后仍可从 LSPosed 管理器打开模块设置", hidden) { on ->
+                panel.setLauncherHidden(on)
+                hidden = on
             }
         }
     }

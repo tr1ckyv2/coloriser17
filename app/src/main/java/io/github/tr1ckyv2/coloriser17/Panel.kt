@@ -35,9 +35,9 @@ import top.yukonga.miuix.kmp.nav.transition.NavTransitions
 import top.yukonga.miuix.kmp.nav.transition.navTransitionSource
 import kotlinx.coroutines.launch
 
-private val titles = listOf("大小位置", "图标与导航", "机型预设", "关于")
-private val labels = listOf("布局", "图标", "预设", "关于")
-private val icons = listOf(Art.Adjust, Art.Icons, Art.Phone, Art.Info)
+private val titles = listOf("大小位置", "图标与导航", "关于")
+private val labels = listOf("布局", "图标", "关于")
+private val icons = listOf(Art.Adjust, Art.Icons, Art.Info)
 private data object PanelHome : NavKey, java.io.Serializable
 private enum class IconPage(val title: String, val art: Art, val tint: Long) : NavKey {
     CLOCK("时钟与图标", Art.Clock, 0xFF347EFF),
@@ -130,7 +130,6 @@ internal class Panel : Screen() {
         val pager = rememberPagerState { titles.size }
         val scroll = List(titles.size) { rememberLazyListState() }
         val scope = rememberCoroutineScope()
-        LaunchedEffect(pager.settledPage) { if (pager.settledPage == 2) catalog.enter() }
         GlassTabs(pager, covered, tabs = { layer ->
             LiquidBottomTabs(
                 selectedTabIndex = { pager.targetPage },
@@ -163,8 +162,7 @@ internal class Panel : Screen() {
                 when (index) {
                     0 -> layoutItems(this@Panel)
                     1 -> iconItems(open)
-                    2 -> presetItems(this@Panel, scroll[index])
-                    3 -> aboutItems(this@Panel)
+                    2 -> aboutItems(this@Panel)
                 }
             }
         }

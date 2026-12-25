@@ -22,16 +22,24 @@
         <activity
             android:name="io.github.tr1ckyv2.coloriser17.Panel"
             android:exported="true">
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
             <!-- Lets LSPosed managers open the module settings. -->
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="de.robv.android.xposed.category.MODULE_SETTINGS" />
             </intent-filter>
         </activity>
+        <!-- Launcher entry; enabled by the app unless hidden in settings. Declared disabled so
+             launchers do not add an app-details placeholder while it is hidden. -->
+        <activity-alias
+            android:name="dev.coloriser17.Launcher"
+            android:targetActivity="io.github.tr1ckyv2.coloriser17.Panel"
+            android:enabled="false"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
 
         <provider
             android:name=".PrefsProvider"

@@ -507,8 +507,16 @@ public final class NotificationCenter {
     }
 
     private static void onAttach(View view) {
-        if (!centerOn() && !clearOn()) return;
+        if (!centerOn() && !clearOn() && !marginOn()) return;
         try {
+            if (marginOn() && "notification_stack_scroller".equals(idName(view))) {
+                applyLockStack(view);
+                if (centerOn() && view instanceof ViewGroup st
+                        && STACK.equals(st.getClass().getName())) {
+                    watchStack(st);
+                    layoutStack(st);
+                }
+            }
             if (centerOn() && shouldHide(view)) {
                 hideNow(view);
                 return;
@@ -1023,6 +1031,7 @@ public final class NotificationCenter {
         if (!c) {
             restoreHidden();
             restoreAllHeaderPins();
+            restoreNativeStatusBar();
         }
     }
 
@@ -1758,7 +1767,6 @@ public final class NotificationCenter {
     private static java.lang.ref.WeakReference<View> sNativeStatusBar =
             new java.lang.ref.WeakReference<>(null);
     private static boolean sNativeStatusBarHidden;
-    private static float sNativeStatusBarAlpha = 1f;
     private static final Map<View, Integer> NATIVE_STRIP_VISIBILITY =
             Collections.synchronizedMap(new WeakHashMap<>());
     private static final Map<View, Float> FAKE_STATUS_ALPHA =
@@ -1803,18 +1811,24 @@ public final class NotificationCenter {
     private static void hideNativeStatusBar() {
         View bar = sNativeStatusBar.get();
         if (bar == null || !bar.isAttachedToWindow()) {
+            if (bar != null && sNativeStatusBarHidden) {
+                try {
+                    if (bar.getAlpha() <= 0.01f) bar.setAlpha(1f);
+                } catch (Throwable ignored) {}
+            }
+            sNativeStatusBarHidden = false;
             bar = findNativeStatusBar();
             if (bar == null) return;
             sNativeStatusBar = new java.lang.ref.WeakReference<>(bar);
-            sNativeStatusBarHidden = false;
         }
-        if (!sNativeStatusBarHidden) {
-            try {
-                sNativeStatusBarAlpha = bar.getAlpha();
+        try {
+            // Hide only a bar that is visible. If SystemUI has already faded the bar out,
+            // leave it alone so a later restore can never write back a zero alpha.
+            if (bar.getAlpha() > 0.01f) {
                 bar.setAlpha(0f);
                 sNativeStatusBarHidden = true;
-            } catch (Throwable ignored) {}
-        }
+            }
+        } catch (Throwable ignored) {}
         STATUS_BAR_HANDLER.removeCallbacks(RESTORE_NATIVE_STATUS_BAR);
         STATUS_BAR_HANDLER.postDelayed(RESTORE_NATIVE_STATUS_BAR, 180L);
     }
@@ -1854,11 +1868,13 @@ public final class NotificationCenter {
         View bar = sNativeStatusBar.get();
         if (bar != null && sNativeStatusBarHidden) {
             try {
-                bar.setAlpha(sNativeStatusBarAlpha);
+                // Restore to the normal visible alpha, and only when the bar is still hidden.
+                // SystemUI may have shown the bar itself while the shade was closing; a saved
+                // alpha from mid-animation (often 0) must not be written back.
+                if (bar.getAlpha() <= 0.01f) bar.setAlpha(1f);
             } catch (Throwable ignored) {}
         }
         sNativeStatusBarHidden = false;
-        sNativeStatusBar = new java.lang.ref.WeakReference<>(null);
         STATUS_BAR_HANDLER.removeCallbacks(RESTORE_NATIVE_STATUS_BAR);
         restoreNativeStrip();
         restoreFakeStatusLayer();
@@ -1892,6 +1908,7 @@ public final class NotificationCenter {
 
     private static void applyHeaderPin(ViewGroup header) {
         if (!centerOn()) {
+            restoreNativeStatusBar();
             restoreHeaderPin(header);
             return;
         }
@@ -1993,6 +2010,8 @@ public final class NotificationCenter {
     private static final float SHADE_RESERVE_DP = 235f;
     private static final float STACK_TOP_DP = 103f;
     private static final float STACK_CLIP_TOP_DP = 229f;
+    /** Lowest screen edge for keyguard cards when they are raised; keeps the clock visible. */
+    private static final float CLOCK_GUARD_DP = 200f;
 
     private static final class StackState {
         final ViewGroup container;
@@ -2277,11 +2296,12 @@ public final class NotificationCenter {
         int baseTop = loc[1] - Math.round(stack.getTranslationY());
         float tr = topInset - baseTop;
         if (Math.abs(stack.getTranslationY() - tr) > 0.5f) stack.setTranslationY(tr);
-        float contentBottom = Float.NEGATIVE_INFINITY;
+        float contentBottom = Float.NEGATIVE_INFINITY, contentTop = Float.POSITIVE_INFINITY;
         for (int i = 0; i < stack.getChildCount(); i++) {
             View child = stack.getChildAt(i);
             if (child.getVisibility() != View.VISIBLE || !ROW.equals(child.getClass().getName())) continue;
             float top = topInset + child.getTop() + child.getTranslationY();
+            contentTop = Math.min(contentTop, top);
             float visualBottom = child.getHeight();
             if (isSummaryRow(child)) {
                 ViewGroup container = groupContainer(child);
@@ -2304,14 +2324,22 @@ public final class NotificationCenter {
         float finalTr = tr;
         if (osy <= 0 && contentBottom > 0f && contentBottom < wantBottom - 1f) {
             finalTr = tr + (wantBottom - contentBottom);
-            if (Math.abs(stack.getTranslationY() - finalTr) > 0.5f) stack.setTranslationY(finalTr);
         }
+        // The keyguard raise translates the stack up by the lock margin. Keep the content below
+        // the clock there, so a taller (or not yet grouped) list does not cover the clock.
+        float shift = lockShift(stack);
+        if (shift < 0f && contentTop < Float.POSITIVE_INFINITY) {
+            float guard = Math.round(CLOCK_GUARD_DP * density);
+            float contentTopScreen = baseTop + finalTr + shift + (contentTop - topInset);
+            if (contentTopScreen < guard) finalTr += guard - contentTopScreen;
+        }
+        if (Math.abs(stack.getTranslationY() - finalTr) > 0.5f) stack.setTranslationY(finalTr);
         // The range is measured only at the scroll top, before any elastic displacement.
         if (osy == 0 && contentBottom > 0f) {
             SCROLL_RANGES.put(stack, Math.max(0, Math.round(contentBottom - bottomEdge)));
         }
-        int clipScreenTop = Math.round(STACK_CLIP_TOP_DP * density);
-        int stackScreenTop = topInset + Math.round(finalTr - tr);
+        int clipScreenTop = Math.round((shift < 0f ? CLOCK_GUARD_DP : STACK_CLIP_TOP_DP) * density);
+        int stackScreenTop = Math.round(topInset + (finalTr - tr) + (shift < 0f ? shift : 0f));
         int clipLocalTop = clipScreenTop - stackScreenTop;
         int clipLocalBottom = bottomEdge - stackScreenTop;
         Rect clip = new Rect(0, Math.max(0, clipLocalTop), stack.getWidth(),

@@ -435,7 +435,7 @@ final class ClockIcons {
             }catch(Exception|LinkageError error){
                 BADGE.error("时钟图标布局",error);
                 clocks.diagnostics.error("时钟后图标",error);
-                android.util.Log.w("iOS27StatusBar","Clock icon: "+Match.reason(error));
+                android.util.Log.w("Coloriser17","Clock icon: "+Match.reason(error));
             }
             try{return chain.proceed();}
             finally{if(added!=0)ClockSlot.restore(exclusions,key,added);}

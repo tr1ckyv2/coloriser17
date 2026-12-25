@@ -144,6 +144,6 @@
     <string name="sym_game">Game</string>
     <string name="sym_plane">Airplane</string>
 
-    <string name="title">iOS 27 Status Bar</string>
+    <string name="title">Coloriser 17</string>
     <string name="about_intro">Customizes the status bar and gesture navigation for ColorOS 17. Preview iOS-style layouts and adjust gesture bar length and bottom gap.</string>
 </resources>

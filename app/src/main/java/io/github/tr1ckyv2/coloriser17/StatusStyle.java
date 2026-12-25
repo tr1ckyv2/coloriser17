@@ -15,7 +15,7 @@ import java.util.concurrent.atomic.AtomicInteger;
 /** Resolve only named SystemUI resources. The host and module have separate ID spaces. */
 final class StatusStyle {
     private final XposedInterface module;
-    private static final String TAG="iOS27StatusBar";
+    private static final String TAG="Coloriser17";
     private final SparseArray<Entry> entries=new SparseArray<>();
     private final AtomicInteger hits=new AtomicInteger();
     private Resources icons;

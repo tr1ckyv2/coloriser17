@@ -43,7 +43,7 @@ final class StatusFonts {
             }catch(Exception error){ModuleLog.error("字体加载",error);
                 entry.face=null;
                 ModuleLog.event("字体 "+which,"加载失败，回退至系统绘制 请求="+weight);
-                Log.w("iOS27StatusBar","Failed to load "+which+" weight "+weight,error);
+                Log.w("Coloriser17","Failed to load "+which+" weight "+weight,error);
             }
             entry.weight=weight;
         }

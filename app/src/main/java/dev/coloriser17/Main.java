@@ -20,7 +20,7 @@ import java.util.*;
 import java.util.concurrent.atomic.AtomicBoolean;
 
 public final class Main extends XposedModule {
-    private static final String PKG = Protocol.SYSTEM, TAG = "iOS27StatusBar";
+    private static final String PKG = Protocol.SYSTEM, TAG = "Coloriser17";
     private StatusStyle style;
     private boolean styleEnabled;
     private final Map<String,String> hooks=new LinkedHashMap<>();

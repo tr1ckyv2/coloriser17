@@ -275,6 +275,20 @@ public abstract class Screen extends androidx.activity.ComponentActivity {
         catch(ActivityNotFoundException|SecurityException e){ModuleLog.error("网页链接",e);toast("无法打开链接，请检查浏览器设置");}
     }
     void toast(String s){Toast.makeText(this,I18n.INSTANCE.t(s),Toast.LENGTH_SHORT).show();}
+    boolean launcherHidden(){return local.getBoolean("hideLauncher",false);}
+    void setLauncherHidden(boolean hidden){
+        local.edit().putBoolean("hideLauncher",hidden).apply();
+        applyLauncher(hidden);
+    }
+    private void applyLauncher(boolean hidden){
+        try{
+            getPackageManager().setComponentEnabledSetting(
+                new ComponentName(this,"dev.coloriser17.Launcher"),
+                hidden?android.content.pm.PackageManager.COMPONENT_ENABLED_STATE_DISABLED
+                    :android.content.pm.PackageManager.COMPONENT_ENABLED_STATE_ENABLED,
+                android.content.pm.PackageManager.DONT_KILL_APP);
+        }catch(RuntimeException e){ModuleLog.error("启动器图标",e);}
+    }
     @Override protected void attachBaseContext(Context base){
         android.content.SharedPreferences bp=base.getSharedPreferences("coloriser17",android.content.Context.MODE_PRIVATE);
         String ch=bp.getString("app_language","");
@@ -288,6 +302,7 @@ public abstract class Screen extends androidx.activity.ComponentActivity {
         I18n.INSTANCE.init(this);
         DeviceNames.prepare();
         local=getSharedPreferences("diagnostics",MODE_PRIVATE);
+        applyLauncher(local.getBoolean("hideLauncher",false));
         night=(getResources().getConfiguration().uiMode&48)==32;
         appearance=new Appearance(local,night);
         getWindow().getDecorView().setFilterTouchesWhenObscured(true);
