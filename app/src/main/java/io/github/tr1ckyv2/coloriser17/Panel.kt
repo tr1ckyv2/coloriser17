@@ -54,7 +54,7 @@ private val defaults = mapOf(AppleFont.RAT.custom to false, AppleFont.BATTERY.cu
     "arrows" to true, "merge" to true, AUTO_LOCATION to true, GLYPHS to true, ANIMATE to true,
     FOCUS to false, CAPSULES to false, HIDE_APPS to false, NOTIFICATION_SIZE to false,
     NOTIFICATION_CENTER to true, ROUND_CLEAR_ALL to true, LOCK_NOTIF_BOTTOM to true,
-    IMMERSIVE_NAV to false)
+    IOS_CONTROL_CENTER to false, IMMERSIVE_NAV to false)
 
 
 internal class Panel : Screen() {
@@ -473,6 +473,11 @@ internal class Panel : Screen() {
     }
 
     private fun LazyListScope.iconItems(open: (IconPage) -> Unit) {
+        item {
+            GlassCard {
+                Toggle(IOS_CONTROL_CENTER,"iOS 控制中心","将 ColorOS 控制中心换成 iOS 风格界面，保留滑动关闭手势")
+            }
+        }
         item {
             GlassCard {
                 Toggle("style","iOS 27 内置图标",styleNote.ifBlank { "替换移动信号、Wi-Fi、电池和充电闪电" })

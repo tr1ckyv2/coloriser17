@@ -6,6 +6,7 @@ final class Protocol {
     static final String APPLE_RAT="apple_rat", APPLE_BATTERY="apple_battery", PREVIEW=APP+".PREVIEW", SESSION="preview_session";
     static final String NOTIFICATION_CENTER="ios_notification_center", ROUND_CLEAR_ALL="ios_round_clear_all",
         LOCK_NOTIF_BOTTOM="ios_lock_notification_bottom", LOCK_NOTIF_BOTTOM_DP="ios_lock_notification_bottom_dp";
+    static final String IOS_CONTROL_CENTER="ios_control_center";
     static final int LOCK_BOTTOM_MIN=24, LOCK_BOTTOM_MAX=480, LOCK_BOTTOM_DEFAULT=300;
     static int lockBottom(int dp){return Math.max(LOCK_BOTTOM_MIN,Math.min(LOCK_BOTTOM_MAX,dp));}
     static final String IMMERSIVE_NAV="immersive_nav";

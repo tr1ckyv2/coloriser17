@@ -3,6 +3,7 @@ package dev.coloriser17;
 import dev.coloriser17.BuildConfig;
 import dev.coloriser17.xposed.Xp;
 import io.github.tr1ckyv2.coloriser17.NotificationCenter;
+import io.github.tr1ckyv2.coloriser17.IosQuickSettingsHook;
 import android.app.Application;
 import android.content.*;
 import android.content.res.ColorStateList;
@@ -1443,6 +1444,7 @@ public final class Main extends XposedModule {
             install("下拉隐藏时钟后图标",cl,loader->clockIcons.installClockMirror(this,loader));
             install("通知图标跟随时钟",cl,loader->clockIcons.installNotifications(this,loader));
             install("iOS 通知中心",cl,loader->NotificationCenter.install(loader,prefs));
+            install("iOS 控制中心",cl,loader->IosQuickSettingsHook.install(loader,prefs));
             install("下拉时钟测量",cl,loader->clocks.installHeader(this,loader));
             install("图标大小与间距",cl,this::setupIcons);
             install("下拉无缝过渡",cl,this::setupMirrors);

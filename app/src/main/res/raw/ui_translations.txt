@@ -529,3 +529,5 @@ Liquid Glass 通知卡片、居中日期与时钟，隐藏设置按钮和展开�
 锁屏通知上移||Raise lock screen notifications||Kilit ekranı bildirimlerini yukarı al||Поднять уведомления экрана блокировки
 调整锁屏与息屏通知的底部边距，避免被时钟和快捷操作遮挡||Adjusts the bottom margin of lock screen and AOD notifications so the clock and shortcuts do not cover them||Kilit ekranı ve AOD bildirimlerinin alt boşluğunu ayarlar; saat ve kısayollar üstlerini kapatmaz||Меняет нижний отступ уведомлений экрана блокировки и AOD, чтобы часы и ярлыки их не перекрывали
 通知底部边距||Notification bottom margin||Bildirim alt boşluğu||Нижний отступ уведомлений
+iOS 控制中心||iOS Control Center||iOS Kontrol Merkezi||Центр управления iOS
+将 ColorOS 控制中心换成 iOS 风格界面，保留滑动关闭手势||Replaces the ColorOS control center with an iOS-style panel and keeps swipe-to-close||ColorOS kontrol merkezini iOS tarzı panelle değiştirir; kaydırarak kapatma hareketi korunur||Заменяет центр управления ColorOS панелью в стиле iOS и сохраняет закрытие свайпом
